@@ -1,0 +1,8 @@
+spark.png
+size:64,36
+filter:Linear,Linear
+bbox
+bounds:4,17,14,14
+spark_1
+bounds:22,4,27,37
+rotate:90

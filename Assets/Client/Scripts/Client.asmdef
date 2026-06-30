@@ -1,0 +1,31 @@
+{
+    "name": "Client",
+    "rootNamespace": "",
+    "references": [
+        "Severex.Core",
+        "Severex.RateUs",
+        "Severex.Tutorial",
+        "Severex.Cheats",
+        "UniTask",
+        "UniTask.DOTween",
+        "VContainer",
+        "DOTween.Modules",
+        "spine-csharp",
+        "spine-unity",
+        "Unity.TextMeshPro",
+        "LunarConsole",
+        "NativeShare.Runtime",
+        "Severex.Purchasing",
+        "Severex.Ads",
+        "Unity.Purchasing"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

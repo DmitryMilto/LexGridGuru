@@ -1,0 +1,18 @@
+syntax = "proto3";
+package com.severex.cross.word.puzzle.logic;
+
+option csharp_namespace = "";
+
+message ProgressData {
+    int32 themeIndexForLoading = 2;
+    int32 currentThemeLevelIndex = 3;
+    //TODO: add progress data
+
+    //for Statistics
+    int32 TotalCompletedThemesLevels = 8;
+    int32 TotalCompletedThemesWords = 9;
+    
+    int32 LoopIndex = 10;
+
+    int32 currentThemeIndex = 11; // for migration to RN
+}

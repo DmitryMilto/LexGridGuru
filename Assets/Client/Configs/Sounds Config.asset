@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e467d0f93cf942b6b3b8f11a6e7ec2eb, type: 3}
+  m_Name: Sounds Config
+  m_EditorClassIdentifier: 
+  Sounds:
+    m_keys:
+    - click
+    - cellCorrect
+    - correct
+    - finish
+    - goal
+    - hint
+    - incorrect
+    - level
+    - shopHint
+    - tap
+    - tap2
+    - win
+    m_values:
+    - {fileID: 8300000, guid: eb3d4611fb12c47428d75ba9e5216a69, type: 3}
+    - {fileID: 8300000, guid: f19626a2fd6db4f469b57584dd8f1e91, type: 3}
+    - {fileID: 8300000, guid: 2f69a5fd2309b445a9990eedf09dc472, type: 3}
+    - {fileID: 8300000, guid: 78016b74e81b645e1906d15ca9f19229, type: 3}
+    - {fileID: 8300000, guid: c27cf83fa1f074723b9c8998f582ba15, type: 3}
+    - {fileID: 8300000, guid: b8059fcf6854346e4804a507a09cb5f8, type: 3}
+    - {fileID: 8300000, guid: ef03a561ae6e24c449cc01118bb832ab, type: 3}
+    - {fileID: 8300000, guid: a18df94bef10040b8b8c9ba18e0dbd7d, type: 3}
+    - {fileID: 8300000, guid: cb96119eb277545749ea98e53d743a68, type: 3}
+    - {fileID: 8300000, guid: 44ad6d337a11d4d02a7d4425e52943fc, type: 3}
+    - {fileID: 8300000, guid: d46be6a567c0c4a3bb094b40ce828028, type: 3}
+    - {fileID: 8300000, guid: f7a9b5ac4793f4ac19bfd5c0064e1c5c, type: 3}

@@ -1,0 +1,149 @@
+{
+  "leaderBoard": {
+    "userPoints": 0,
+    "userRank": "bronze",
+    "previosRank": "bronze",
+    "previosPoints": 0,
+    "userName": "Панда",
+    "leaderboardUsers": [
+      {
+        "name": "Азар",
+        "points": 100,
+        "maxLevel": 2,
+        "classData": {
+          "name": "Candidate Magister",
+          "localizedName": "Кандидат в Магистры",
+          "quizzes": 24,
+          "icon": 225,
+          "iconBW": 226,
+          "totalQuizzes": 181,
+          "state": "locked"
+        }
+      },
+      {
+        "name": "Степан",
+        "points": 400,
+        "maxLevel": 6,
+        "classData": {
+          "name": "Master",
+          "localizedName": "Мастер",
+          "quizzes": 20,
+          "icon": 221,
+          "iconBW": 222,
+          "totalQuizzes": 135,
+          "state": "locked"
+        }
+      },
+      {
+        "name": "Эмин Васильев",
+        "points": 200,
+        "maxLevel": 3,
+        "classData": {
+          "name": "Senior Master",
+          "localizedName": "Старший Мастер",
+          "quizzes": 22,
+          "icon": 223,
+          "iconBW": 224,
+          "totalQuizzes": 157,
+          "state": "locked"
+        }
+      },
+      {
+        "name": "криптаКвантум",
+        "points": 200,
+        "maxLevel": 3,
+        "classData": {
+          "name": "Master",
+          "localizedName": "Мастер",
+          "quizzes": 20,
+          "icon": 221,
+          "iconBW": 222,
+          "totalQuizzes": 135,
+          "state": "locked"
+        }
+      },
+      {
+        "name": "вспомнименя",
+        "points": 200,
+        "maxLevel": 5,
+        "classData": {
+          "name": "Class C",
+          "localizedName": "Класс C",
+          "quizzes": 8,
+          "letter": "C",
+          "icon": 207,
+          "iconLarge": 208,
+          "color": "#815BC0",
+          "totalQuizzes": 36,
+          "state": "locked"
+        }
+      },
+      {
+        "name": "ИсидораГ",
+        "points": 200,
+        "maxLevel": 3,
+        "classData": {
+          "name": "Candidate Expert",
+          "localizedName": "Кандидат в Эксперты",
+          "quizzes": 12,
+          "icon": 213,
+          "iconBW": 214,
+          "totalQuizzes": 67,
+          "state": "locked"
+        }
+      },
+      {
+        "name": "Кирилл",
+        "points": 200,
+        "maxLevel": 4,
+        "classData": {
+          "name": "Expert",
+          "localizedName": "Эксперт",
+          "quizzes": 14,
+          "icon": 215,
+          "iconBW": 216,
+          "totalQuizzes": 81,
+          "state": "locked"
+        }
+      },
+      {
+        "name": "Максим Иванов",
+        "points": 200,
+        "maxLevel": 3,
+        "classData": {
+          "name": "Class C",
+          "localizedName": "Класс C",
+          "quizzes": 8,
+          "letter": "C",
+          "icon": 207,
+          "iconLarge": 208,
+          "color": "#815BC0",
+          "totalQuizzes": 36,
+          "state": "locked"
+        }
+      },
+      {
+        "name": "Роман",
+        "points": 200,
+        "maxLevel": 2,
+        "classData": {
+          "name": "Class E",
+          "localizedName": "Класс E",
+          "quizzes": 6,
+          "letter": "E",
+          "icon": 203,
+          "iconLarge": 204,
+          "color": "#FFB800",
+          "totalQuizzes": 21,
+          "state": "locked"
+        }
+      }
+    ],
+    "lastLeaderboardUpdate": 1761477094100,
+    "_persist": {
+      "version": -1,
+      "rehydrated": true
+    }
+  },
+  "sessionDate": "26-10"
+}

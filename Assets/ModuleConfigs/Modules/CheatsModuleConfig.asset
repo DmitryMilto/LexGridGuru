@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5a6f7e731b69a4398be82f2ba51115bd, type: 3}
+  m_Name: CheatsModuleConfig
+  m_EditorClassIdentifier: 
+  IsEnabled: 1
+  CheatCanvasSortOrder: 10000
+  CheatButtonSortOrder: 9999
+  CheatsCanvasPrefab: {fileID: 2994575213740220653, guid: dc260dd32183f4a66afbe129812f5043, type: 3}

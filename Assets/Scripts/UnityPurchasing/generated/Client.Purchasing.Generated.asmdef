@@ -1,0 +1,18 @@
+{
+  "name": "Client.Purchasing.Generated",
+  "rootNamespace": "",
+  "references": [
+    "Unity.Purchasing.SecurityStub",
+    "Unity.Purchasing.SecurityCore",
+    "Unity.Purchasing.Security"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

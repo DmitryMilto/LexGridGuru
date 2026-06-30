@@ -1,0 +1,1600 @@
+{
+  "themes": {
+    "theme": {
+      "key": 2,
+      "prior": 2,
+      "name": "Health",
+      "icon": "themes.themes.2.icon.file",
+      "levels": [
+        {
+          "key": 1676527400156,
+          "prior": 0,
+          "phrase": "When we touch something, we send messages to our brain at approximately 360 km/h. The fastest signals in our bodies are sent by larger, myelinated axons found in neurons that transmit the sense of touch or proprioception – 80-120 m/s (288-432 kilometers per hour). Scientists believe that this reflects the evolution of these senses – pain was among the most important things to sense, and so was the first to develop through small, simple nerves. More nuanced senses like vibration and light touch evolved later, in larger, more complex structures.",
+          "solution": "send messages to our brain",
+          "words": [
+            {
+              "word": "media",
+              "question": "Source of information that many take at face value"
+            },
+            {
+              "word": "august",
+              "question": "Eighth month of the Gregorian calendar"
+            },
+            {
+              "word": "nude",
+              "question": "Not wearing clothes"
+            },
+            {
+              "word": "bar",
+              "question": "Block of something solid"
+            },
+            {
+              "word": "boards",
+              "question": "Long pieces of wood"
+            }
+          ],
+          "wordstype": "regular",
+          "fact_img": "factV2s.facts.1676527400156.fact_img.file",
+          "fact_tab_img": "factV2s.facts.1676527400156.fact_tab_img.file",
+          "headertext": 1,
+          "lastupdate": 1755520256086,
+          "hasFact_img": true,
+          "hasFact_tab_img": true
+        },
+        {
+          "key": 1676527400256,
+          "prior": 1,
+          "phrase": "Laughing 100 times is equivalent to 15 minutes of exercise on a stationary bike. Laughter is good for your heart and has been shown to reduce stress. Studies show having a smile on your face can release endorphins, which make you feel better and help boost your mood and improve sleep. If you are able to put a smile on your face, the laughter will come more easily and the stress will melt more readily.\r\n\r\nWhen you are stressed, your body releases cortisol. Because it’s known as the stress hormone, cortisol gets a bad rap, but it plays an important role in the body. It helps manage blood sugar levels, reduces inflammation, manages metabolism, and triggers the fight or flight response in your body at critical times. But too much cortisol and your body feels that stress. Laughter is one of the ways your body can help regulate cortisol. Laughing increases your oxygen intake, which stimulates body circulation and decreases your cortisol levels. Some studies show that just the act of laughing—without having humor in it—can have positive stress-relieving effects.\r\n\r\nSome of the other benefits of laughter also include boosting your immune system, a defense against infectious organisms entering through the respiratory tract, a lowering of your blood pressure and increasing of your vascular blood flow.",
+          "solution": "exercise on a stationary bike",
+          "words": [
+            {
+              "word": "concert",
+              "question": "Public performance"
+            },
+            {
+              "word": "train",
+              "question": "Line of railroad cars"
+            },
+            {
+              "word": "text",
+              "question": "LOL for one"
+            },
+            {
+              "word": "nearby",
+              "question": "Close at hand"
+            },
+            {
+              "word": "station",
+              "question": "Stopping place"
+            },
+            {
+              "word": "box",
+              "question": "Open cargo container of a vehicle"
+            },
+            {
+              "word": "say",
+              "question": "Express something using words"
+            },
+            {
+              "word": "stick",
+              "question": "Slender piece of wood"
+            }
+          ],
+          "wordstype": "regular",
+          "fact_img": "factV2s.facts.1676527400256.fact_img.file",
+          "fact_tab_img": "factV2s.facts.1676527400256.fact_tab_img.file",
+          "headertext": 1,
+          "hasFact_img": true,
+          "hasFact_tab_img": true
+        },
+        {
+          "key": 1676527400357,
+          "prior": 2,
+          "phrase": "It's not just coughs and sneezes that spread diseases. One single bacteria cell can multiply to become more than eight million cells in less than 24 hours.\r\n\r\nGrowth of bacterial cultures is defined as an increase in the number of bacteria in a population rather than in the size of individual cells. The growth of a bacterial population occurs in a geometric or exponential manner: with each division cycle (generation), one cell gives rise to 2 cells, then 4 cells, then 8 cells, then 16, then 32, and so forth.\r\n\r\nThe time required for the formation of a generation is called the generation time. The generation time, which varies among bacteria, is controlled by many environmental conditions and by the nature of the bacterial species. For example, Clostridium perfringens, one of the fastest-growing bacteria, has an optimum generation time of about 10 minutes; Escherichia coli can double every 20 minutes; and the slow-growing Mycobacterium tuberculosis has a generation time in the range of 12 to 16 hours. Some researchers have suggested that certain bacteria populations living deep below Earth’s surface may grow at extremely slow rates, reproducing just once every several thousand years.",
+          "solution": "single bacteria cell can multiply",
+          "words": [
+            {
+              "word": "science",
+              "question": "Magic but explainable"
+            },
+            {
+              "word": "payment",
+              "question": "Amount of money that someone receive"
+            },
+            {
+              "word": "club",
+              "question": "Society for activity"
+            },
+            {
+              "word": "sign",
+              "question": "Written symbol"
+            },
+            {
+              "word": "linear",
+              "question": "Involving a single dimension"
+            },
+            {
+              "word": "site",
+              "question": "Point of an occurrence or event"
+            },
+            {
+              "word": "nice",
+              "question": "Attractive, enjoyable, or pleasant"
+            }
+          ],
+          "wordstype": "regular",
+          "fact_img": "factV2s.facts.1676527400357.fact_img.file",
+          "fact_tab_img": "factV2s.facts.1676527400357.fact_tab_img.file",
+          "headertext": 1,
+          "hasFact_img": true,
+          "hasFact_tab_img": true
+        },
+        {
+          "key": 1676527400459,
+          "prior": 3,
+          "phrase": "Ever wondered why there are mirrors in front of the cardio section at gym? Watching yourself run in a mirror can make a treadmill workout go by faster and feel easier.\r\n\r\nStudies show that workout mirrors can work for or against you depending on a variety of factors. On the positive side, they’re wonderful at helping you perfect your form — particularly at the barre. Looking at your position helps you fix poor posture, control your breathing or relax your muscles. Alternatively, mirrors can interfere with our internal focus and cause us to shift our attention from feeling how our bodies move to scrutinizing how they look in motion.\r\n\r\nThat being said, research shows that \"external focus (focusing on how your movements affect the environment around you) leads to better performance than internal focus (focusing on how specific body parts or muscle groups are moving) during physical tasks\". Think of it like stepping up to bat in baseball. You’re more likely to hit a home run if you keep your eye on the ball — not by sensing how your body moves as you swing the bat.",
+          "solution": "Watching yourself run in a mirror",
+          "words": [
+            {
+              "word": "again",
+              "question": "Ad infinitum"
+            },
+            {
+              "word": "info",
+              "question": "Content or data"
+            },
+            {
+              "word": "written",
+              "question": "Not involve speaking or drawing"
+            },
+            {
+              "word": "minute",
+              "question": "60 seconds"
+            },
+            {
+              "word": "story",
+              "question": "Narration or legend"
+            },
+            {
+              "word": "estate",
+              "question": "Social or political class"
+            },
+            {
+              "word": "name",
+              "question": "Someone who is famous or well known"
+            },
+            {
+              "word": "line",
+              "question": "Long thin mark"
+            },
+            {
+              "word": "until",
+              "question": "Continuing as far as a particular place"
+            },
+            {
+              "word": "much",
+              "question": "Large amount of something"
+            }
+          ],
+          "wordstype": "regular",
+          "headertext": 1
+        },
+        {
+          "key": 1676527400561,
+          "prior": 4,
+          "phrase": "Although it only takes you a few minutes to eat a meal, it takes your body hours to completely digest the food. The exact time it take for food to pass through the digestive tract depends on the amount and types of food. Factors such as sex, metabolism, and a range of digestive issues can also affect the speed of the digestive process.\r\n\r\nIn general, food takes 24 to 72 hours to move through your digestive tract. At first, food travels relatively quickly through your digestive system. Within 6 to 8 hours, the food has moved its way through your stomach, small intestine, and large intestine. Once in your large intestine, the partially digested contents of your meal can sit for more than a day while it’s broken down even more. The normal range for transit time includes the following: gastric emptying (2 to 5 hours), small bowel transit (2 to 6 hours), colonic transit (10 to 59 hours), and whole gut transit (10 to 73 hours).\r\n\r\nYour digestion rate is also based on what you’ve eaten. Meat and fish can take as long as 2 days to fully digest. The proteins and fats they contain are complex molecules that take longer for your body to pull apart. By contrast, fruits and vegetables, which are high in fiber, can move through your system in less than a day. In fact, these high fiber foods help your digestive track run more efficiently in general.\r\n\r\nThe quickest to digest are processed, sugary junk foods like candy bars. Your body tears through them in a matter of hours, quickly leaving you hungry again.",
+          "solution": "takes you a few minutes to eat",
+          "words": [
+            {
+              "word": "way",
+              "question": "Opening for passage"
+            },
+            {
+              "word": "yet",
+              "question": "Up to now or so far"
+            },
+            {
+              "word": "items",
+              "question": "Individual things"
+            },
+            {
+              "word": "often",
+              "question": "On many occasions"
+            },
+            {
+              "word": "teens",
+              "question": "Years of life between 13 and 19"
+            },
+            {
+              "word": "site",
+              "question": "Spatial location"
+            },
+            {
+              "word": "known",
+              "question": "At your fingertips"
+            },
+            {
+              "word": "issue",
+              "question": "Set made available"
+            }
+          ],
+          "wordstype": "regular",
+          "fact_img": "factV2s.facts.1676527400561.fact_img.file",
+          "fact_tab_img": "factV2s.facts.1676527400561.fact_tab_img.file",
+          "headertext": 1,
+          "hasFact_img": true,
+          "hasFact_tab_img": true
+        }
+      ],
+      "medium_icon": "themes.themes.2.medium_icon.file",
+      "large_icon": "themes.themes.2.large_icon.file",
+      "lastupdate": 1755520256086,
+      "publish": true,
+      "mobile_illustration": "themeMain_Unique_Question.themes.2.mobile_illustration.file",
+      "tablet_illustration": "themeMain_Unique_Question.themes.2.tablet_illustration.file",
+      "icon_mobile_illustration": "themeMain_Unique_Question.themes.2.icon_mobile_illustration.file",
+      "icon_tablet_illustration": "themeMain_Unique_Question.themes.2.icon_tablet_illustration.file",
+      "lang": "en",
+      "type": "silver",
+      "themeIndex": 2
+    },
+    "themeIndex": 2,
+    "expectedIndex": 4,
+    "loopedIndex": -1,
+    "nextTheme": null,
+    "todayDate": "21-10",
+    "todayThemes": [
+      {
+        "key": 3,
+        "prior": 3,
+        "name": "History",
+        "icon": "themes.themes.3.icon.file",
+        "levels": [
+          {
+            "key": 1676527400764,
+            "prior": 0,
+            "phrase": "Damascus, Syria is the oldest continuously inhabited city in the world. Continuously inhabited since at least 11,000 years ago, it was named the Arab Capital of Culture in 2008.\n\nFounded in the 3rd millennium B.C., Damascus was an important cultural and commercial centre, by virtue of its geographical position at the crossroads of the orient and the occident, between Africa and Asia. The old city of Damascus is considered to be among the oldest continually inhabited cities in the world. Excavations at Tell Ramad on the outskirts of the city have demonstrated that Damascus was inhabited as early as 8,000 to 10,000 BC. However, it is not documented as an important city until the arrival of the Aramaeans. In the Medieval period, it was the centre of a flourishing craft industry, with different areas of the city specializing in particular trades or crafts.\n\nThe city exhibits outstanding evidence of the civilizations which created it - Hellenistic, Roman, Byzantine and Islamic. In particular, the Umayyad caliphate created Damascus as its capital, setting the scene for the city's ongoing development as a living Muslim, Arab city, upon which each succeeding dynasty has left and continues to leave its mark.\n\nIn spite of Islam's prevailing influence, traces of earlier cultures particularly the Roman and Byzantine continue to be seen in the city. Thus the city today is based on a Roman plan and maintains the aspect and the orientation of the Greek city, in that all its streets are oriented north-south or east-west and is a key example of urban planning.",
+            "solution": "Continuously inhabited since",
+            "words": [
+              {
+                "word": "count",
+                "question": "Say numbers in order"
+              },
+              {
+                "word": "house",
+                "question": "Residence for a religious community"
+              },
+              {
+                "word": "unless",
+                "question": "Except on the condition that"
+              },
+              {
+                "word": "body",
+                "question": "Main part of something"
+              },
+              {
+                "word": "auctions",
+                "question": "Sales of property to the highest bidder"
+              },
+              {
+                "word": "illusion",
+                "question": "Misleading image presented to the vision"
+              }
+            ],
+            "wordstype": "regular",
+            "fact_img": "factV2s.facts.1676527400764.fact_img.file",
+            "fact_tab_img": "factV2s.facts.1676527400764.fact_tab_img.file",
+            "headertext": 1,
+            "lastupdate": 1755520144454,
+            "hasFact_img": true,
+            "hasFact_tab_img": true
+          },
+          {
+            "key": 1676527400865,
+            "prior": 1,
+            "phrase": "Cleopatra had Greek ancestors! As far as historians can tell, partially Egypt's famous femme fatale was actually Greek. When Alexander the great passed away in 323 BCE in Babylon, his entire empire was divided between his generals. Ptolemy I Soter, a pure Macedonian Greek, companion and historian of Alexander, received Egypt. Ptolemy I Soter was the founder of the Ptolemy Dynasty.\r\n\r\nCleopatra was born in 69 BCE, to Ptolemy XII and Cleopatra V (members of the Ptolemy dynasty preferred incest to preserve the purity of their bloodline) in Alexandria, Egypt. She was the 2nd daughter of Ptolemy XII. She was the 7th descendant of the Ptolemy dynasty, inheriting the name Cleopatra VII, simply known as Cleopatra. So, it's clear that Cleopatra was not an Egyptian but a Macedonian Greek.\r\n\r\nShe was the last descendant of the Macedonians to rule Egypt. She ruled Egypt for 21 years. Although she wasn't an Egyptian, she was the only one in her family who learned the Egyptian language. Apart from Egyptian, she also knew many other languages and she was also a naval commander. Cleopatra was known for her administrative skills and intellectual personality which made her even more desirable. She was highly accomplished as a human being and garnered the respect of all her subjects. She was even worshipped by Egyptians for over 400 years.",
+            "solution": "femme fatale was actually Greek",
+            "words": [
+              {
+                "word": "way",
+                "question": "Thoroughfare for travel"
+              },
+              {
+                "word": "safety",
+                "question": "Situation in which you are protected from harm"
+              },
+              {
+                "word": "gate",
+                "question": "Opening in a wall or fence"
+              },
+              {
+                "word": "make",
+                "question": "Lay out and construct"
+              },
+              {
+                "word": "career",
+                "question": "A job or series of related jobs"
+              },
+              {
+                "word": "useful",
+                "question": "Efficient or helpful"
+              }
+            ],
+            "wordstype": "regular",
+            "fact_img": "facts.facts.1676527400865.fact_img.file",
+            "fact_tab_img": "factV2s.facts.1676527400865.fact_tab_img.file",
+            "headertext": 1,
+            "hasFact_img": true,
+            "hasFact_tab_img": true
+          },
+          {
+            "key": 1676527400967,
+            "prior": 2,
+            "phrase": "Did you know Abraham Lincoln is in the wrestling hall of fame? Lincoln had only one loss among his around 300 contests. He earned a reputation for this in New Salem, Illinois, as an elite fighter.\r\n\r\nMost notable among Lincoln’s athletic endeavors as a young man was wrestling. He competed in wrestling matches for more than a decade of his youth and rarely lost. His abilities were formally recognized by the National Wrestling Hall of Fame, which inducted him as an \"Outstanding American\" in the sport in 1992. A mural of Lincoln engaged in a wrestling match adorns the wall just inside the front doors of the Hall of Fame museum in Stillwater, Oklahoma.\r\n\r\nThe best-known story about Lincoln and wrestling dates to 1830, shortly after he had moved to New Salem, Illinois. A group of tough and rugged young men, the Clary’s Grove gang, tested the 22-year-old newcomer, who, unlike them, didn’t drink and was fond of reading books. Lincoln soon found himself agreeing to wrestle Jack Armstrong, leader of the gang and the toughest of that rowdy bunch from the nearby settlement of Clary’s Grove. Some accounts have Lincoln \"throwing\" Armstrong and winning the match; others say Lincoln lost; still others say they wrestled to a stalemate. Either way, he acquitted himself well, earning the respect of Armstrong and his followers and establishing himself high in the male hierarchy of the community.",
+            "solution": "had only one loss",
+            "words": [
+              {
+                "word": "days",
+                "question": "Periods of time that a week is divided into"
+              },
+              {
+                "word": "old",
+                "question": "Medieval or ancient"
+              },
+              {
+                "word": "lady",
+                "question": "Woman of superior social position"
+              },
+              {
+                "word": "shall",
+                "question": "Verb used for saying what you intend to do"
+              },
+              {
+                "word": "sony",
+                "question": "The Microsoft of the electronics industry"
+              },
+              {
+                "word": "send",
+                "question": "Cause to issue"
+              }
+            ],
+            "wordstype": "regular",
+            "fact_img": "factV2s.facts.1676527400967.fact_img.file",
+            "fact_tab_img": "factV2s.facts.1676527400967.fact_tab_img.file",
+            "headertext": 1,
+            "hasFact_img": true,
+            "hasFact_tab_img": true
+          },
+          {
+            "key": 1676527401069,
+            "prior": 3,
+            "phrase": "The shortest war in history lasted 44 minutes and occurred on August 27, 1896. It was between Britain and Zanzibar, known as the Anglo-Zanzibar War, and resulted in a British victory.\r\n\r\nThe immediate cause of the war was the death of the pro-British Sultan Hamad bin Thuwaini on 25 August 1896 and the subsequent succession of Sultan Khalid bin Barghash. The British authorities preferred Hamoud bin Mohammed, who was more favorable to British interests, as sultan. In the agreement of 14 June 1890 instituting a British protectorate over Zanzibar, a candidate for accession to the sultanate should obtain the permission of the British consul, and Khalid had not fulfilled this requirement. The British considered this a casus belli and sent an ultimatum to Khalid demanding that he order his forces to stand down and leave the palace. In response, Khalid called up his palace guard and barricaded himself inside the palace.\r\n\r\nThe ultimatum expired at 09:00 East Africa Time (EAT) on 27 August. A bombardment, opened at 09:02, set the palace on fire and disabled the defending artillery. Аfter a short fight the flag at the palace was shot down and fire ceased at 09:46.\r\n\r\nThe sultan's forces sustained roughly 500 casualties, while only one British sailor was injured. Sultan Khalid received asylum in the German consulate before escaping to German East Africa (in the mainland part of present Tanzania). The British quickly placed Sultan Hamoud in power at the head of a puppet government. The war marked the end of the Zanzibar Sultanate as a sovereign state and the start of a period of heavy British influence.",
+            "solution": "shortest war in history",
+            "words": [
+              {
+                "word": "wrist",
+                "question": "Part between hand and arm"
+              },
+              {
+                "word": "areas",
+                "question": "Parts of a city, town, country"
+              },
+              {
+                "word": "other",
+                "question": "Referring to additional people or things"
+              },
+              {
+                "word": "internet",
+                "question": "Electronic communications network"
+              },
+              {
+                "word": "entry",
+                "question": "Descriptive record"
+              },
+              {
+                "word": "tyson",
+                "question": "____ chicken nuggets"
+              }
+            ],
+            "wordstype": "regular",
+            "fact_img": "factV2s.facts.1676527401069.fact_img.file",
+            "fact_tab_img": "factV2s.facts.1676527401069.fact_tab_img.file",
+            "headertext": 1,
+            "hasFact_img": true,
+            "hasFact_tab_img": true
+          },
+          {
+            "key": 1676527401169,
+            "prior": 4,
+            "phrase": "Tug of War used to be an Olympic sport between 1900 and 1920. The nation to win the most medals in this was Britain with 5 medals, then the USA with 3.\r\n\r\nThe modern revival of the ancient Greek Olympic Games became a reality in 1896 under the influence of Frenchman Baron Pierre de Coubertin. Tug of war first featured in the Olympic Games at the Paris Games of 1900. In its first two appearances at the Games, teams consisted of just 5 or 6 pulling members.\r\n\r\nIn early Olympics, many teams consisted of athletes who were taking part in other events. The 1900 Olympics saw the United States withdraw their team because three of their team were involved in the hammer throwing event. The first tug of war Olympic gold medal went to a combined team from Sweden and Denmark, after they defeated France in the final. The team of 6 from France included Constantin Henriquez de Zubiera who became the first black medalist in the history of the Olympic Games. He went on to win gold at a later Olympic Games with the French Rugby Union team.",
+            "solution": "used to be an Olympic sport",
+            "words": [
+              {
+                "word": "location",
+                "question": "Discovering where someone or something is"
+              },
+              {
+                "word": "member",
+                "question": "Someone who belongs to a club"
+              },
+              {
+                "word": "contents",
+                "question": "Things that are inside something"
+              },
+              {
+                "word": "patients",
+                "question": "Individuals awaiting or under medical care"
+              },
+              {
+                "word": "saturday",
+                "question": "Day after Friday and before Sunday"
+              },
+              {
+                "word": "boredom",
+                "question": "Disinterest or apathy"
+              }
+            ],
+            "wordstype": "regular",
+            "fact_img": "factV2s.facts.1676527401169.fact_img.file",
+            "fact_tab_img": "factV2s.facts.1676527401169.fact_tab_img.file",
+            "headertext": 1,
+            "hasFact_img": true,
+            "hasFact_tab_img": true
+          }
+        ],
+        "medium_icon": "themes.themes.3.medium_icon.file",
+        "lastupdate": 1755520144454,
+        "large_icon": "themes.themes.3.large_icon.file",
+        "publish": true,
+        "mobile_illustration": "themeMain_Unique_Question.themes.3.mobile_illustration.file",
+        "tablet_illustration": "themeMain_Unique_Question.themes.3.tablet_illustration.file",
+        "icon_mobile_illustration": "themeMain_Unique_Question.themes.3.icon_mobile_illustration.file",
+        "icon_tablet_illustration": "themeMain_Unique_Question.themes.3.icon_tablet_illustration.file",
+        "lang": "en",
+        "type": "gold",
+        "themeIndex": 3
+      },
+      {
+        "key": 2,
+        "prior": 2,
+        "name": "Health",
+        "icon": "themes.themes.2.icon.file",
+        "levels": [
+          {
+            "key": 1676527400156,
+            "prior": 0,
+            "phrase": "When we touch something, we send messages to our brain at approximately 360 km/h. The fastest signals in our bodies are sent by larger, myelinated axons found in neurons that transmit the sense of touch or proprioception – 80-120 m/s (288-432 kilometers per hour). Scientists believe that this reflects the evolution of these senses – pain was among the most important things to sense, and so was the first to develop through small, simple nerves. More nuanced senses like vibration and light touch evolved later, in larger, more complex structures.",
+            "solution": "send messages to our brain",
+            "words": [
+              {
+                "word": "media",
+                "question": "Source of information that many take at face value"
+              },
+              {
+                "word": "august",
+                "question": "Eighth month of the Gregorian calendar"
+              },
+              {
+                "word": "nude",
+                "question": "Not wearing clothes"
+              },
+              {
+                "word": "bar",
+                "question": "Block of something solid"
+              },
+              {
+                "word": "boards",
+                "question": "Long pieces of wood"
+              }
+            ],
+            "wordstype": "regular",
+            "fact_img": "factV2s.facts.1676527400156.fact_img.file",
+            "fact_tab_img": "factV2s.facts.1676527400156.fact_tab_img.file",
+            "headertext": 1,
+            "lastupdate": 1755520256086,
+            "hasFact_img": true,
+            "hasFact_tab_img": true
+          },
+          {
+            "key": 1676527400256,
+            "prior": 1,
+            "phrase": "Laughing 100 times is equivalent to 15 minutes of exercise on a stationary bike. Laughter is good for your heart and has been shown to reduce stress. Studies show having a smile on your face can release endorphins, which make you feel better and help boost your mood and improve sleep. If you are able to put a smile on your face, the laughter will come more easily and the stress will melt more readily.\r\n\r\nWhen you are stressed, your body releases cortisol. Because it’s known as the stress hormone, cortisol gets a bad rap, but it plays an important role in the body. It helps manage blood sugar levels, reduces inflammation, manages metabolism, and triggers the fight or flight response in your body at critical times. But too much cortisol and your body feels that stress. Laughter is one of the ways your body can help regulate cortisol. Laughing increases your oxygen intake, which stimulates body circulation and decreases your cortisol levels. Some studies show that just the act of laughing—without having humor in it—can have positive stress-relieving effects.\r\n\r\nSome of the other benefits of laughter also include boosting your immune system, a defense against infectious organisms entering through the respiratory tract, a lowering of your blood pressure and increasing of your vascular blood flow.",
+            "solution": "exercise on a stationary bike",
+            "words": [
+              {
+                "word": "concert",
+                "question": "Public performance"
+              },
+              {
+                "word": "train",
+                "question": "Line of railroad cars"
+              },
+              {
+                "word": "text",
+                "question": "LOL for one"
+              },
+              {
+                "word": "nearby",
+                "question": "Close at hand"
+              },
+              {
+                "word": "station",
+                "question": "Stopping place"
+              },
+              {
+                "word": "box",
+                "question": "Open cargo container of a vehicle"
+              },
+              {
+                "word": "say",
+                "question": "Express something using words"
+              },
+              {
+                "word": "stick",
+                "question": "Slender piece of wood"
+              }
+            ],
+            "wordstype": "regular",
+            "fact_img": "factV2s.facts.1676527400256.fact_img.file",
+            "fact_tab_img": "factV2s.facts.1676527400256.fact_tab_img.file",
+            "headertext": 1,
+            "hasFact_img": true,
+            "hasFact_tab_img": true
+          },
+          {
+            "key": 1676527400357,
+            "prior": 2,
+            "phrase": "It's not just coughs and sneezes that spread diseases. One single bacteria cell can multiply to become more than eight million cells in less than 24 hours.\r\n\r\nGrowth of bacterial cultures is defined as an increase in the number of bacteria in a population rather than in the size of individual cells. The growth of a bacterial population occurs in a geometric or exponential manner: with each division cycle (generation), one cell gives rise to 2 cells, then 4 cells, then 8 cells, then 16, then 32, and so forth.\r\n\r\nThe time required for the formation of a generation is called the generation time. The generation time, which varies among bacteria, is controlled by many environmental conditions and by the nature of the bacterial species. For example, Clostridium perfringens, one of the fastest-growing bacteria, has an optimum generation time of about 10 minutes; Escherichia coli can double every 20 minutes; and the slow-growing Mycobacterium tuberculosis has a generation time in the range of 12 to 16 hours. Some researchers have suggested that certain bacteria populations living deep below Earth’s surface may grow at extremely slow rates, reproducing just once every several thousand years.",
+            "solution": "single bacteria cell can multiply",
+            "words": [
+              {
+                "word": "science",
+                "question": "Magic but explainable"
+              },
+              {
+                "word": "payment",
+                "question": "Amount of money that someone receive"
+              },
+              {
+                "word": "club",
+                "question": "Society for activity"
+              },
+              {
+                "word": "sign",
+                "question": "Written symbol"
+              },
+              {
+                "word": "linear",
+                "question": "Involving a single dimension"
+              },
+              {
+                "word": "site",
+                "question": "Point of an occurrence or event"
+              },
+              {
+                "word": "nice",
+                "question": "Attractive, enjoyable, or pleasant"
+              }
+            ],
+            "wordstype": "regular",
+            "fact_img": "factV2s.facts.1676527400357.fact_img.file",
+            "fact_tab_img": "factV2s.facts.1676527400357.fact_tab_img.file",
+            "headertext": 1,
+            "hasFact_img": true,
+            "hasFact_tab_img": true
+          },
+          {
+            "key": 1676527400459,
+            "prior": 3,
+            "phrase": "Ever wondered why there are mirrors in front of the cardio section at gym? Watching yourself run in a mirror can make a treadmill workout go by faster and feel easier.\r\n\r\nStudies show that workout mirrors can work for or against you depending on a variety of factors. On the positive side, they’re wonderful at helping you perfect your form — particularly at the barre. Looking at your position helps you fix poor posture, control your breathing or relax your muscles. Alternatively, mirrors can interfere with our internal focus and cause us to shift our attention from feeling how our bodies move to scrutinizing how they look in motion.\r\n\r\nThat being said, research shows that \"external focus (focusing on how your movements affect the environment around you) leads to better performance than internal focus (focusing on how specific body parts or muscle groups are moving) during physical tasks\". Think of it like stepping up to bat in baseball. You’re more likely to hit a home run if you keep your eye on the ball — not by sensing how your body moves as you swing the bat.",
+            "solution": "Watching yourself run in a mirror",
+            "words": [
+              {
+                "word": "again",
+                "question": "Ad infinitum"
+              },
+              {
+                "word": "info",
+                "question": "Content or data"
+              },
+              {
+                "word": "written",
+                "question": "Not involve speaking or drawing"
+              },
+              {
+                "word": "minute",
+                "question": "60 seconds"
+              },
+              {
+                "word": "story",
+                "question": "Narration or legend"
+              },
+              {
+                "word": "estate",
+                "question": "Social or political class"
+              },
+              {
+                "word": "name",
+                "question": "Someone who is famous or well known"
+              },
+              {
+                "word": "line",
+                "question": "Long thin mark"
+              },
+              {
+                "word": "until",
+                "question": "Continuing as far as a particular place"
+              },
+              {
+                "word": "much",
+                "question": "Large amount of something"
+              }
+            ],
+            "wordstype": "regular",
+            "headertext": 1
+          },
+          {
+            "key": 1676527400561,
+            "prior": 4,
+            "phrase": "Although it only takes you a few minutes to eat a meal, it takes your body hours to completely digest the food. The exact time it take for food to pass through the digestive tract depends on the amount and types of food. Factors such as sex, metabolism, and a range of digestive issues can also affect the speed of the digestive process.\r\n\r\nIn general, food takes 24 to 72 hours to move through your digestive tract. At first, food travels relatively quickly through your digestive system. Within 6 to 8 hours, the food has moved its way through your stomach, small intestine, and large intestine. Once in your large intestine, the partially digested contents of your meal can sit for more than a day while it’s broken down even more. The normal range for transit time includes the following: gastric emptying (2 to 5 hours), small bowel transit (2 to 6 hours), colonic transit (10 to 59 hours), and whole gut transit (10 to 73 hours).\r\n\r\nYour digestion rate is also based on what you’ve eaten. Meat and fish can take as long as 2 days to fully digest. The proteins and fats they contain are complex molecules that take longer for your body to pull apart. By contrast, fruits and vegetables, which are high in fiber, can move through your system in less than a day. In fact, these high fiber foods help your digestive track run more efficiently in general.\r\n\r\nThe quickest to digest are processed, sugary junk foods like candy bars. Your body tears through them in a matter of hours, quickly leaving you hungry again.",
+            "solution": "takes you a few minutes to eat",
+            "words": [
+              {
+                "word": "way",
+                "question": "Opening for passage"
+              },
+              {
+                "word": "yet",
+                "question": "Up to now or so far"
+              },
+              {
+                "word": "items",
+                "question": "Individual things"
+              },
+              {
+                "word": "often",
+                "question": "On many occasions"
+              },
+              {
+                "word": "teens",
+                "question": "Years of life between 13 and 19"
+              },
+              {
+                "word": "site",
+                "question": "Spatial location"
+              },
+              {
+                "word": "known",
+                "question": "At your fingertips"
+              },
+              {
+                "word": "issue",
+                "question": "Set made available"
+              }
+            ],
+            "wordstype": "regular",
+            "fact_img": "factV2s.facts.1676527400561.fact_img.file",
+            "fact_tab_img": "factV2s.facts.1676527400561.fact_tab_img.file",
+            "headertext": 1,
+            "hasFact_img": true,
+            "hasFact_tab_img": true
+          }
+        ],
+        "medium_icon": "themes.themes.2.medium_icon.file",
+        "large_icon": "themes.themes.2.large_icon.file",
+        "lastupdate": 1755520256086,
+        "publish": true,
+        "mobile_illustration": "themeMain_Unique_Question.themes.2.mobile_illustration.file",
+        "tablet_illustration": "themeMain_Unique_Question.themes.2.tablet_illustration.file",
+        "icon_mobile_illustration": "themeMain_Unique_Question.themes.2.icon_mobile_illustration.file",
+        "icon_tablet_illustration": "themeMain_Unique_Question.themes.2.icon_tablet_illustration.file",
+        "lang": "en",
+        "type": "silver",
+        "themeIndex": 2
+      },
+      {
+        "key": 1,
+        "prior": 1,
+        "name": "Around the World",
+        "icon": "themes.themes.1.icon.file",
+        "levels": [
+          {
+            "key": 1676527399550,
+            "prior": 0,
+            "phrase": "You can skip the bug spray in Iceland. Iceland is the only country in the world where you are safe from mosquitos: they don't live on the island!\r\n\r\nIn Greenland and Northern Scandinavia, the mosquito pupa hibernates beneath ice during the winter, and hatches as a fly as soon as the ice melts. This happens in spring, as polar winters are continuous. Icelandic winters are variable. There can be a sudden rise in temperature in the middle of winter, with a thaw, then the temperature will drop again.\r\n\r\nUnder these conditions the pupa would hatch. The mosquito would then need to find prey from which to suck blood, then it would need several days for the eggs to mature, to meet a mate and lay the eggs in a pond or marsh. Changes in climate in Iceland are so rapid that the mosquito does not have sufficient time to complete its lifecycle. Under these conditions the pupa would not be mature when temperatures dropped again and ice formed on the ponds.",
+            "solution": "Iceland is the only country",
+            "words": [
+              {
+                "word": "cars",
+                "question": "Vehicles moving on wheels"
+              },
+              {
+                "word": "casino",
+                "question": "Place where people gamble "
+              },
+              {
+                "word": "toner",
+                "question": "Liquid cosmetic for cleansing the skin"
+              },
+              {
+                "word": "hard",
+                "question": "Not easy to bend or break"
+              },
+              {
+                "word": "industry",
+                "question": "Manufacturing activity as a whole"
+              },
+              {
+                "word": "sales",
+                "question": "Period of time when a shop reduces the prices"
+              }
+            ],
+            "wordstype": "regular",
+            "fact_img": "factV2s.facts.1676527399550.fact_img.file",
+            "fact_tab_img": "factV2s.facts.1676527399550.fact_tab_img.file",
+            "headertext": 1,
+            "hasFact_img": true,
+            "hasFact_tab_img": true
+          },
+          {
+            "key": 1676527399651,
+            "prior": 1,
+            "phrase": "There may be plenty of sand in the Middle East, but not the type of sand needed for building. This is why countries like Saudi Arabia and the United Arab Emirates import sand from Australia.\r\n\r\nIn fact, 95% of Saudi Arabia is a desert. But desert sand is much different than the sand you’d find at the beach. The sand in the desert has been eroded by thousands of years of wind and as a result, is very smooth and fine. The sand you’d find at the beach or near water (maritime sand) is coarser as a result of water erosion. This is the type of sand Saudi Arabia needs.\r\n\r\nBut Saudi Arabia has almost 1,700 miles of coastline. How do they need more maritime sand? Due to years of growth in the country, particularly in the areas of construction, Saudi Arabia has a large shortage of useable maritime sand. As a result, they’ve turned to countries like Australia and Scotland to get their sand.\r\n\r\nSaudi Arabia is not the only country in need of sand. China uses more sand in one year than the United States used in the entire 20th century. China is so hungry for sand, that they’re dredging almost a million tons of it per day out Lake Poyang. The world is consuming millions of tons of sand a day, but the process of making it takes thousands of years. As the population grows, more infrastructure is needed to support it. Many nations will continue to see growth, the demand for sand will go up, and this sand shortage will only get worse.",
+            "solution": "import sand from Australia",
+            "words": [
+              {
+                "word": "son",
+                "question": "A boy or man in relation to his parents"
+              },
+              {
+                "word": "motor",
+                "question": "One that imparts motion on a boat"
+              },
+              {
+                "word": "arts",
+                "question": "Paintings, drawings, and sculptures"
+              },
+              {
+                "word": "london",
+                "question": "Where Covent Garden is"
+              },
+              {
+                "word": "input",
+                "question": "Advice or recommendation"
+              },
+              {
+                "word": "similar",
+                "question": "Having characteristics in common"
+              },
+              {
+                "word": "floor",
+                "question": "The level base of a room"
+              }
+            ],
+            "wordstype": "regular",
+            "fact_img": "factV2s.facts.1676527399651.fact_img.file",
+            "fact_tab_img": "factV2s.facts.1676527399651.fact_tab_img.file",
+            "headertext": 1,
+            "hasFact_img": true,
+            "hasFact_tab_img": true
+          },
+          {
+            "key": 1676527399752,
+            "prior": 2,
+            "phrase": "The world's longest commercial flight connects New York to Singapore: 19 hours of whopping 9,527-miles nonstop journey operated by Singapore Airlines. The carrier also operates a five-times-weekly hop from Newark to Singapore which is the world's second-longest flight by about 2 miles, as well as another extremely long journey from Los Angeles to — you guessed it — Singapore.\r\n\r\nAs the airline industry continues to emerge from the COVID-19 pandemic, other carriers also announced some new and interesting ultra-long-haul routes for 2022. There is a new Air New Zealand flight from New York to Auckland — which begins Saturday — and a Qantas flight from Dallas-Fort Worth to Melbourne, Australia. Additionally, another notable ultra-long-haul route — Qantas’ nonstop between London and Perth, Australia — has resumed after its pandemic-related suspension.\r\n\r\nAdditionally, keep in mind that the listed time is what the airlines block in their schedules. During actual travel, flights can be shorter or longer depending on the winds.",
+            "solution": "longest commercial flight connects",
+            "words": [
+              {
+                "word": "film",
+                "question": "Movie, motion picture"
+              },
+              {
+                "word": "are",
+                "question": "Present tense plural of be"
+              },
+              {
+                "word": "files",
+                "question": "Collection of records as for a computer"
+              },
+              {
+                "word": "shoes",
+                "question": "Something that you wear on each foot"
+              },
+              {
+                "word": "listing",
+                "question": "Act of leaning or swaying to one side"
+              },
+              {
+                "word": "act",
+                "question": "Process of doing something"
+              },
+              {
+                "word": "lot",
+                "question": "Resulting choice"
+              }
+            ],
+            "wordstype": "regular",
+            "fact_img": "factV2s.facts.1676527399752.fact_img.file",
+            "fact_tab_img": "factV2s.facts.1676527399752.fact_tab_img.file",
+            "headertext": 1,
+            "hasFact_img": true,
+            "hasFact_tab_img": true
+          },
+          {
+            "key": 1676527399852,
+            "prior": 3,
+            "phrase": "Have you ever wondered why Queen Elizabeth appears on Canadian and Australian money? The Queen was head of state in both countries. By the way, the image of the Queen can be found on the currency of more than 15 countries. Among them, Canada and Australia are the most popular, as well as New Zealand and, of course, United Kingdom. This list includes Bermuda, St. Lucia and Montserrat, along with other Caribbean nations that use the Eastern Caribbean dollar. Currency in many Oceania countries also bears the Queen’s portrait.\n\nTradition suggests that King Charles III will replace the Queen’s effigy on these countries’ currencies, although it has not been announced in most countries yet. In some cases, images of the monarch could be replaced by something else, as some Commonwealth countries have done in recent years, like Jamaica and the small African nation of Seychelles.\n\nThe Queen’s image has been on Commonwealth currency so long that there was apparently some confusion as to whether the money was still valid after her death. A statement from the Bank of England clarified that the \"Queen will continue to be legal tender\" in the United Kingdom, as is the case with other nations. A portrait of King Charles III is expected to replace the Queen on U.K. currency.",
+            "solution": "head of state in both countries",
+            "words": [
+              {
+                "word": "earth",
+                "question": "Our planet"
+              },
+              {
+                "word": "ice",
+                "question": "Frozen water"
+              },
+              {
+                "word": "sun",
+                "question": "The Earth is orbiting around it"
+              },
+              {
+                "word": "bear",
+                "question": "Paddington or Winnie-the-Pooh"
+              },
+              {
+                "word": "forecast",
+                "question": "Weather predictions"
+              },
+              {
+                "word": "standard",
+                "question": "A level of quality accepted as normal"
+              }
+            ],
+            "wordstype": "regular",
+            "fact_img": "factV2s.facts.1676527399852.fact_img.file",
+            "fact_tab_img": "factV2s.facts.1676527399852.fact_tab_img.file",
+            "headertext": 1,
+            "internetwords": [],
+            "lastupdate": 1721219301675,
+            "hasFact_img": true,
+            "hasFact_tab_img": true
+          },
+          {
+            "key": 1676527399953,
+            "prior": 4,
+            "phrase": "Think learning a second language is difficult? Try 840. That is the number of languages currently spoken in Papua New Guinea.\r\n\r\nThe oldest group of languages in Papua New Guinea are the so-called \"Papuan\" languages, introduced by the first human settlers 40,000 years ago. Despite falling under the \"Papuan\" umbrella, these languages do not share a single root. Instead, they are split into dozens of unrelated families (with some isolates—languages with no relatives at all—left over). This contrasts with Papua New Guinea’s Austronesian languages, which arrived some 3,500 years ago, probably from a single Taiwanese source. Things were further complicated in the 1800s by the arrival of English- and German-speaking colonists. After independence, Papua New Guinea adopted three official languages.\r\n\r\nEnglish is the main language of government and commerce. In most everyday contexts the most widely spoken language is Tok Pisin (“Pidgin Language”; also called Melanesian Pidgin or Neo-Melanesian), a creole combining grammatical elements of indigenous languages, some German, and, increasingly, English. Hiri Motu is a simplified trading language originally used by the people who lived around what is now Port Moresby when it came under that name in 1884.",
+            "solution": "languages currently spoken",
+            "words": [
+              {
+                "word": "let",
+                "question": "Allow or permit"
+              },
+              {
+                "word": "paypal",
+                "question": "Online payment company"
+              },
+              {
+                "word": "learn",
+                "question": "Gain knowledge or understanding"
+              },
+              {
+                "word": "salt",
+                "question": "The ____ of the earth"
+              },
+              {
+                "word": "cure",
+                "question": "Relief from a disease"
+              },
+              {
+                "word": "log",
+                "question": "Record of performance or events"
+              },
+              {
+                "word": "take",
+                "question": "Seize or capture physically"
+              }
+            ],
+            "wordstype": "regular",
+            "fact_img": "factV2s.facts.1676527399953.fact_img.file",
+            "fact_tab_img": "factV2s.facts.1676527399953.fact_tab_img.file",
+            "headertext": 1,
+            "hasFact_img": true,
+            "hasFact_tab_img": true
+          }
+        ],
+        "medium_icon": "themes.themes.1.medium_icon.file",
+        "large_icon": "themes.themes.1.large_icon.file",
+        "lastupdate": 1721219301675,
+        "publish": true,
+        "mobile_illustration": "themeMain_Unique_Question.themes.1.mobile_illustration.file",
+        "tablet_illustration": "themeMain_Unique_Question.themes.1.tablet_illustration.file",
+        "icon_mobile_illustration": "themeMain_Unique_Question.themes.1.icon_mobile_illustration.file",
+        "icon_tablet_illustration": "themeMain_Unique_Question.themes.1.icon_tablet_illustration.file",
+        "lang": "en",
+        "type": "bronze",
+        "themeIndex": 1
+      },
+      {
+        "key": 0,
+        "prior": 0,
+        "name": "Interesting",
+        "icon": "themes.themes.0.icon.file",
+        "levels": [
+          {
+            "key": 1676527399044,
+            "prior": 0,
+            "phrase": "Coca-Cola was originally green. And it's false! Coca-Cola has always been the same color since its invention in 1886. Like many people who change history, John Pemberton, an Atlanta pharmacist, was inspired by simple curiosity. One afternoon, he stirred up a fragrant, caramel-colored liquid and, when it was done, he carried it a few doors down to Jacobs’ Pharmacy. Here the mixture was combined with carbonated water and sampled by customers who all agreed this new drink was something special. So Jacobs’ Pharmacy put it on sale for 5 cents a glass.\r\n\r\nBy the way in 1943 the U.S. government requested that Coca-Cola be made available to the troops. Robert Woodruff pledges to provide Coke to the military for a nickel regardless of what it costs the Company to produce the product. During the war, 64 portable bottling  plants are sent to Asia, Europe and North Africa. More than 5 billion bottles of Coca-Cola are distributed.",
+            "solution": "was originally green",
+            "words": [
+              {
+                "word": "win",
+                "question": "To gain the victory in a contest"
+              },
+              {
+                "word": "sign",
+                "question": "Write down your name on a document"
+              },
+              {
+                "word": "yes",
+                "question": "An affirmative reply"
+              },
+              {
+                "word": "only",
+                "question": "Unquestionably the best"
+              },
+              {
+                "word": "year",
+                "question": "12 months"
+              }
+            ],
+            "publish": true,
+            "wordstype": "regular",
+            "fact_img": "factV2s.facts.1676527399044.fact_img.file",
+            "fact_tab_img": "factV2s.facts.1676527399044.fact_tab_img.file",
+            "headertext": 1,
+            "hasFact_img": true,
+            "hasFact_tab_img": true
+          },
+          {
+            "key": 1676527399146,
+            "prior": 1,
+            "phrase": "Hot water will turn into ice faster than cold water. Hot water can in fact freeze faster than cold water for a wide range of experimental conditions. While this phenomenon has been known for centuries, and was described by Aristotle, Bacon, and Descartes, it was not introduced to the modern scientific community until 1969, by a Tanzanian high school pupil named Mpemba.\n\nIt is still not known exactly why this happens. A number of possible explanations for the effect have been proposed, but so far the experiments do not show clearly which, if any, of the proposed mechanisms is the most important one. But at the moment we have 2 most popular explanations.\n\nFirst, all water evaporates, which means that the liquid (water) \"disappears\" and becomes a vapor, or gas. Hot water evaporates at a much faster rate than cold water. This means that the bowl with hot water actually had less water than the bowl with cold water, which helped it freeze more quickly. Second, convection (the transfer of heat within the water as it moves around) plays a part in helping hot water freeze more quickly than the bowl of cold water. The hot water has more convection currents than cold water, causing it to cool down much more quickly. That's why your bath water always seems to get cold much faster than you'd like! \n\nHowever, there has not yet been an unambiguous and unanimous scientific acceptance and confirmation of Mpemba effect.",
+            "solution": "turn into ice faster",
+            "words": [
+              {
+                "word": "internet",
+                "question": "Worldwide system of computer networks"
+              },
+              {
+                "word": "force",
+                "question": "Gravity, electrical, magnetic e.g."
+              },
+              {
+                "word": "account",
+                "question": "Financial statement"
+              },
+              {
+                "word": "creation",
+                "question": "Act of making, inventing, or producing"
+              },
+              {
+                "word": "case",
+                "question": "Suit or action in law"
+              },
+              {
+                "word": "trees",
+                "question": "Red Maple, balsa and birch"
+              },
+              {
+                "word": "note",
+                "question": "Short letter to someone"
+              }
+            ],
+            "wordstype": "regular",
+            "fact_img": "factV2s.facts.1676527399146.fact_img.file",
+            "fact_tab_img": "factV2s.facts.1676527399146.fact_tab_img.file",
+            "headertext": 1,
+            "internetwords": [],
+            "lastupdate": 1713525187466,
+            "hasFact_img": true,
+            "hasFact_tab_img": true
+          },
+          {
+            "key": 1676527399248,
+            "prior": 2,
+            "phrase": "There are more bacteria in your mouth than there are people in the world. Your mouth is a great place for micropests to dwell. Glistening white plateaus, dark crevices, and slimy surfaces boast steamy temperatures of 95 degrees Fahrenheit. The microbes bathe in a saliva-induced humidity of 100 percent, and eat a lavish diet of sugar and other carbohydrates. Scientists from the faculty of the Harvard School of Dental Medicine have found 615 different species of bacteria living in oral cavity – and they’re still counting.\n\nResearchers (very patient researchers) have painstakingly harvested all the plaque from every surface of every tooth. It weighs, on average, about 10 mg. But the teeth only comprise 1/20 of all the oral surfaces. You have to multiply the 10 mg from the teeth by 20 to get the total biomass including cheeks, tongue, etc. We also know that 1 mg of oral biomass typically contains about 100 million microbes. By multiplying the number of microbes in 1 mg by 20, we get the total number of microbes in the entire oral cavity: 100 million microbes x 20 mg biomass = 20 billion oral microbes.\n\nWhat is even more interesting is that years of detecting and identifying mouth tenants have revealed that bacteria living in healthy mouths can be remarkably different from those living in diseased mouths.",
+            "solution": "more bacteria in your mouth",
+            "words": [
+              {
+                "word": "route",
+                "question": "Way that buses travel regularly"
+              },
+              {
+                "word": "both",
+                "question": "The one as well as the other "
+              },
+              {
+                "word": "air",
+                "question": "Breathable mixture of many gases"
+              },
+              {
+                "word": "county",
+                "question": "Territorial divisions of England and Wales"
+              },
+              {
+                "word": "nor",
+                "question": "Introduce a further negative statement"
+              },
+              {
+                "word": "then",
+                "question": "Soon after that "
+              },
+              {
+                "word": "menu",
+                "question": "List or assortment of offerings in a restaurant"
+              }
+            ],
+            "wordstype": "regular",
+            "fact_img": "factV2s.facts.1676527399248.fact_img.file",
+            "fact_tab_img": "factV2s.facts.1676527399248.fact_tab_img.file",
+            "headertext": 1,
+            "lastupdate": 1742196384298,
+            "hasFact_img": true,
+            "hasFact_tab_img": true
+          },
+          {
+            "key": 1676527399348,
+            "prior": 4,
+            "phrase": "An ostrich's eye is bigger than its brain. Ostrich also possess the largest eyes of any bird. Their eyes are about 2 inches in diameter, the size of a pool ball. This makes them five times larger than human eyes. Those huge eyes aren’t just for show either—ostriches have fantastic vision. The birds can see for long distances, thanks to their height and sharp eyes, allowing them to spot predators before they get too close.\r\n\r\nOverall, birds tend to have smaller brains than mammals of a similar size. A study from 2008 did suggest that an ostrich’s brain is slightly underdeveloped as compared to the brains of a duck, goose, and stork. Ostrich brains are about 1.5 inches wide, according to the study. They are also about 17 times lighter than the brains of the three other species on average. Compared to their body weight, the brain of the ostrich weighed less when compared to the brain-to-body weight ratio of the other birds.\r\n\r\nWhat makes these birds unique is some other facts about them. This great bird has only two toes while all other birds have three or four. Ostriches kick forward, not backward, because that's the direction in which their knees bend. Also ostriches never need to drink water - some of it they make internally, and the rest is derived from the vegetation they eat.",
+            "solution": "bigger than its brain",
+            "words": [
+              {
+                "word": "start",
+                "question": "Place of beginning"
+              },
+              {
+                "word": "training",
+                "question": "Process or method of one that trains"
+              },
+              {
+                "word": "three",
+                "question": "Equivalent to the sum of one and two"
+              },
+              {
+                "word": "bin",
+                "question": "Box used for storage"
+              },
+              {
+                "word": "night",
+                "question": "Time from dusk to dawn"
+              }
+            ],
+            "publish": true,
+            "wordstype": "regular",
+            "fact_img": "factV2s.facts.1676527399348.fact_img.file",
+            "fact_tab_img": "factV2s.facts.1676527399348.fact_tab_img.file",
+            "headertext": 1,
+            "hasFact_img": true,
+            "hasFact_tab_img": true
+          }
+        ],
+        "lastupdate": 1742196384298,
+        "medium_icon": "themes.themes.0.medium_icon.file",
+        "large_icon": "themes.themes.0.large_icon.file",
+        "publish": true,
+        "mobile_illustration": "themeMain_Unique_Question.themes.0.mobile_illustration.file",
+        "tablet_illustration": "themeMain_Unique_Question.themes.0.tablet_illustration.file",
+        "icon_mobile_illustration": "themeMain_Unique_Question.themes.0.icon_mobile_illustration.file",
+        "icon_tablet_illustration": "themeMain_Unique_Question.themes.0.icon_tablet_illustration.file",
+        "lang": "en",
+        "type": "bronze",
+        "themeIndex": 0
+      }
+    ],
+    "todayCompletedThemesCount": 2,
+    "activeTodayThemeIndex": 2,
+    "isThemesLoading": false,
+    "modeLevels": 9,
+    "modeWords": 57,
+    "isNewGame": true,
+    "themesMapping": [
+      {
+        "expectedIndex": 0,
+        "loopedIndex": -1,
+        "themeIndex": 0
+      },
+      {
+        "expectedIndex": 1,
+        "loopedIndex": -1,
+        "themeIndex": 1
+      },
+      {
+        "expectedIndex": 2,
+        "loopedIndex": -1,
+        "themeIndex": 2
+      },
+      {
+        "expectedIndex": 3,
+        "loopedIndex": -1,
+        "themeIndex": 3
+      }
+    ],
+    "_persist": {
+      "version": -1,
+      "rehydrated": true
+    }
+  },
+  "themesDaily": {
+    "theme": {
+      "name": "2025-10-09",
+      "lastupdate": 1721124029985,
+      "key": "2024-10-09",
+      "levels": [
+        {
+          "key": 1721073579972,
+          "wordstype": "regular",
+          "prior": 0,
+          "phrase": "With an average weight of approximately 212 mg, one egg can meet more than half of the 300 mg daily requirement. Eating a few cooked eggs, a day will help you increase your High-Density Lipoprotein (HDL), also known as \"good cholesterol\". \nIncreased HDL can also lessen the risk of heart disease, stroke, etc. The recommended daily egg intake, as recommended by nutritionists, is 60 grams, or two large eggs.",
+          "solution": "can also lessen the risk of heart disease",
+          "words": [
+            {
+              "word": "cheshire",
+              "question": "Сat popularised by Lewis Carroll"
+            },
+            {
+              "word": "harness",
+              "question": "Safety equipment for climbers"
+            },
+            {
+              "word": "strike",
+              "question": "Bowlers aim for this"
+            },
+            {
+              "word": "tiles",
+              "question": "Scrabble game pieces"
+            },
+            {
+              "word": "filth",
+              "question": "Novel by Scottish writer Irvine Welsh"
+            },
+            {
+              "word": "creator",
+              "question": "Artist or designer"
+            },
+            {
+              "word": "danish",
+              "question": "Pastry or nationality"
+            },
+            {
+              "word": "reset",
+              "question": "Return to initial state"
+            }
+          ],
+          "publish": "true",
+          "lastupdate": 1721122173525,
+          "internetwords": [
+            {
+              "word": "cheshire",
+              "question": "Cheese type"
+            },
+            {
+              "word": "enters",
+              "question": "Takes part"
+            },
+            {
+              "word": "harness",
+              "question": "Tackle"
+            },
+            {
+              "word": "strikes",
+              "question": "Three cause a K"
+            },
+            {
+              "word": "tiles",
+              "question": "Gamepieces"
+            },
+            {
+              "word": "fifteen",
+              "question": "Bart Starr wore it at Green Bay"
+            },
+            {
+              "word": "creator",
+              "question": "Author."
+            },
+            {
+              "word": "natalie",
+              "question": "Name for a Christmas girl."
+            },
+            {
+              "word": "danish",
+              "question": "Breakfast order"
+            },
+            {
+              "word": "discs",
+              "question": "Items for a certain jockey"
+            },
+            {
+              "word": "reset",
+              "question": "Order to a typographer"
+            },
+            {
+              "word": "neil",
+              "question": "___ Kinnock, 1980's-90's British Labor Party leader"
+            },
+            {
+              "word": "retained",
+              "question": "Hired an attorney"
+            }
+          ],
+          "headertext": 1
+        },
+        {
+          "key": 1721073681667,
+          "wordstype": "regular",
+          "prior": 1,
+          "phrase": "Ice cream has been around since at least the 4th century B.C.E. According to historians, it was Nero, the ancient Roman emperor from 37 to 68 C.E., who once requested for a dessert that was made of ice from the local mountains blended with different fruits, which can be called an early version of ice cream.\nHowever, King Tang (618–97 C.E.) from the Shang region, China is regarded as the one who developed a more conventional ice cream recipe, which was a blend of ice and milk.",
+          "solution": "once requested for a dessert that was made of ice",
+          "words": [
+            {
+              "word": "suffice",
+              "question": "Enough to meet requirements"
+            },
+            {
+              "word": "crunch",
+              "question": "Crispy snack sound"
+            },
+            {
+              "word": "marquis",
+              "question": "Noble rank below duke"
+            },
+            {
+              "word": "tread",
+              "question": "Part of wheel in contact with road"
+            },
+            {
+              "word": "unaware",
+              "question": "Oblivious to the situation"
+            },
+            {
+              "word": "heron",
+              "question": "Wading bird with long legs"
+            },
+            {
+              "word": "oasis",
+              "question": "Desert's green refuge"
+            },
+            {
+              "word": "marian",
+              "question": "Lady of Robin Hood lore"
+            }
+          ],
+          "publish": "true",
+          "lastupdate": 1721123259524,
+          "internetwords": [
+            {
+              "word": "dinners",
+              "question": "Fundraising events"
+            },
+            {
+              "word": "suffice",
+              "question": "Do"
+            },
+            {
+              "word": "motifs",
+              "question": "Recurring themes"
+            },
+            {
+              "word": "crunch",
+              "question": "Pretzel-eating sound"
+            },
+            {
+              "word": "marquis",
+              "question": "Nobleman."
+            },
+            {
+              "word": "trait",
+              "question": "Baldness or blue eyes, say"
+            },
+            {
+              "word": "tread",
+              "question": "Its gradual loss leads to baldness"
+            },
+            {
+              "word": "mans",
+              "question": "Provides a staff for"
+            },
+            {
+              "word": "unaware",
+              "question": "In la-la land"
+            },
+            {
+              "word": "ecard",
+              "question": "Hallmark.com choice"
+            },
+            {
+              "word": "heron",
+              "question": "Shore wader"
+            },
+            {
+              "word": "marian",
+              "question": "Robin Hood's sweetheart."
+            },
+            {
+              "word": "momma",
+              "question": "\"Throw __ From the Train\""
+            }
+          ],
+          "headertext": 1
+        },
+        {
+          "key": 1721073747872,
+          "wordstype": "regular",
+          "prior": 2,
+          "phrase": "Saffron is the most expensive spice in the world by weight, with a price ranging from $5,000 per kilogram or higher. It is derived from the stigmas of the crocus flower and is known for its intense, earthy flavor.  To get one pound of saffron, you would need 75,000 of these blossoms! The main growing regions for saffron are Italy, Spain, Afghanistan, and Iran.",
+          "solution": "most expensive spice in the world by weight",
+          "words": [
+            {
+              "word": "popcorn",
+              "question": "What might be sold in cinema"
+            },
+            {
+              "word": "boiler",
+              "question": "Heating appliance in a home"
+            },
+            {
+              "word": "tycoon",
+              "question": "Wealthy business magnate"
+            },
+            {
+              "word": "diver",
+              "question": "Plunge-taker in the sea"
+            },
+            {
+              "word": "exporter",
+              "question": "Supplier to foreign markets"
+            },
+            {
+              "word": "whip",
+              "question": "Dessert topping, light and fluffy"
+            },
+            {
+              "word": "verdict",
+              "question": "Legal ruling by jury"
+            },
+            {
+              "word": "redesign",
+              "question": "Revamp the original plan"
+            },
+            {
+              "word": "monopoly",
+              "question": "Market control by one entity"
+            }
+          ],
+          "publish": "true",
+          "lastupdate": 1721123694241,
+          "internetwords": [
+            {
+              "word": "popcorn",
+              "question": "Movie-theater snack"
+            },
+            {
+              "word": "boiler",
+              "question": "Part of a steam engine."
+            },
+            {
+              "word": "tycoon",
+              "question": "Magnate."
+            },
+            {
+              "word": "diver",
+              "question": "Grebe or loon."
+            },
+            {
+              "word": "loser",
+              "question": "Unlucky one."
+            },
+            {
+              "word": "exporter",
+              "question": "European automaker, e.g."
+            },
+            {
+              "word": "proving",
+              "question": "Testing by experiment."
+            },
+            {
+              "word": "shiny",
+              "question": "Straight from the mint"
+            },
+            {
+              "word": "xtreme",
+              "question": "The \"X\" in XFL, so some thought"
+            },
+            {
+              "word": "whip",
+              "question": "Congressional floor leader."
+            },
+            {
+              "word": "verdict",
+              "question": "Jury's decision"
+            },
+            {
+              "word": "redesign",
+              "question": "Interior decorator's job"
+            },
+            {
+              "word": "todo",
+              "question": "Fuss."
+            },
+            {
+              "word": "pots",
+              "question": "Partners of pans"
+            }
+          ],
+          "headertext": 1
+        },
+        {
+          "key": 1721073813291,
+          "wordstype": "regular",
+          "prior": 3,
+          "phrase": "Mango holds the prestigious title of being India’s national fruit. Its sweet and delicious flavor won hearts of many worldwide. Cultivated for over 4000 years in India, it symbolizes prosperity, abundance, and richness. \nMango offers a delightful blend of taste and nutrition. A mere cup (165 grams) of fresh mango provides a wealth of nutrients: vitamins A, C, E, K, copper, folate, vitamin B6, niacin, and magnesium. Moreover, it contains potassium that supports muscle and nerve function, as well as thiamine that aids energy metabolism.",
+          "solution": "contains potassium that supports muscle and nerve",
+          "words": [
+            {
+              "word": "violet",
+              "question": "Color in the rainbow spectrum"
+            },
+            {
+              "word": "carnival",
+              "question": "Celebration with costumes and music"
+            },
+            {
+              "word": "nicholas",
+              "question": "Saint associated with Christmas"
+            },
+            {
+              "word": "sphere",
+              "question": "Object like a ball or globe"
+            },
+            {
+              "word": "munich",
+              "question": "German city with Oktoberfest"
+            },
+            {
+              "word": "insulin",
+              "question": "Hormone regulating blood sugar"
+            },
+            {
+              "word": "render",
+              "question": "Convert graphics on a screen"
+            },
+            {
+              "word": "adaptor",
+              "question": "Plug-in for different ports"
+            }
+          ],
+          "publish": "true",
+          "lastupdate": 1721123958771,
+          "internetwords": [
+            {
+              "word": "violet",
+              "question": "Like Liz Taylor's eyes"
+            },
+            {
+              "word": "volt",
+              "question": "Part of mV"
+            },
+            {
+              "word": "carnival",
+              "question": "Fair."
+            },
+            {
+              "word": "hussein",
+              "question": "Middle East monarch."
+            },
+            {
+              "word": "incurred",
+              "question": "Occasioned"
+            },
+            {
+              "word": "nicholas",
+              "question": "Last tsar of Russia."
+            },
+            {
+              "word": "sphere",
+              "question": "Area of influence."
+            },
+            {
+              "word": "midi",
+              "question": "The South of France"
+            },
+            {
+              "word": "munich",
+              "question": "Site of \"appeasement,\" 1938."
+            },
+            {
+              "word": "milan",
+              "question": "Fine straw hat"
+            },
+            {
+              "word": "insulin",
+              "question": "Important discovery of 1923."
+            },
+            {
+              "word": "render",
+              "question": "Tear apart"
+            },
+            {
+              "word": "adaptors",
+              "question": "Interconnecting devices"
+            }
+          ],
+          "headertext": 1
+        }
+      ],
+      "publish": true,
+      "lang": "en"
+    },
+    "themeDate": 1759957200000,
+    "unlocked": false,
+    "isNewGame": true,
+    "daysProgress": {
+      "2025-10-07": 4,
+      "2025-10-15": 3,
+      "2025-10-13": 7,
+      "2025-10-14": 7,
+      "2025-10-16": 4
+    },
+    "monthLevels": {
+      "2025-10": 10
+    },
+    "monthTrophies": {
+      "2025-10": [
+        true,
+        false,
+        false
+      ]
+    },
+    "showDailyLevels": false,
+    "animLevelFinish": false,
+    "animDayFinish": null,
+    "modeLevels": 10,
+    "modeWords": 80,
+    "isWaitingAd": false,
+    "showDailyBanner": false,
+    "showBlockedTooltip": false,
+    "welcomePopupShown": true,
+    "bannerAnimation": true,
+    "bannerAnimationShown": true,
+    "_persist": {
+      "version": -1,
+      "rehydrated": true
+    }
+  },
+  "themesBooks": {
+    "theme": null,
+    "themeId": null,
+    "unlocked": false,
+    "isNewGame": true,
+    "booksProgress": null,
+    "modeLevels": 0,
+    "modeWords": 0,
+    "purchasedConsumableBookIds": [],
+    "showBlockedTooltip": false,
+    "_persist": {
+      "version": -1,
+      "rehydrated": true
+    }
+  },
+  "themesBundles": {
+    "bundleId": null,
+    "modeLevels": 0,
+    "modeWords": 0,
+    "completedBundles": 0,
+    "isNewGame": true,
+    "_persist": {
+      "version": -1,
+      "rehydrated": true
+    }
+  }
+}

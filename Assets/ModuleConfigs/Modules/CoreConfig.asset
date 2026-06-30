@@ -1,0 +1,178 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf354c94ddc543f99e46be77a4ee6f1e, type: 3}
+  m_Name: CoreConfig
+  m_EditorClassIdentifier: 
+  IsEnabled: 1
+  ServersMainHostUrl: https://crostic-guru.word-puzzles.com
+  ServerDefaultUrls:
+  - https://crostic-guru-word-puzzles.akamaized.net
+  LockitGoogleUrl: https://script.google.com/macros/s/AKfycbwU8ilFbyH8xbLaDBoV5UM0r-vdOKZb8nznvfFlwBscMlDyVWsL0fnECm4Hx0Mxt8lJ/exec
+  AppVersion: 2
+  AutoRequestUninstallTrackingPushToken: 0
+  AllAnalytics: 7
+  MainAnalytics: 1
+  PurchaseValidationTangles:
+    GooglePlayTangle:
+      Data: pCeA4Q6iQJ0od+f/QZz/aSQYGuhcxQdZvwrjkTru+YyIujs4FjrAOWROyC0u8tcklI8hUfHjd157yZBq2bPUr9toCJu2zDH0rYLiPqhrtl0qXbbPQvVCM0oEMenifF2HsqrePfJAw+Dyz8TL6ESKRDXPw8PDx8LB5uDryweseOSkFpTnx9wz3d0JbzNAw83C8kDDyMBAw8PCLhbOWLK2SaPfZ8FZJINH8/0h7M1uLvMyoV3JvT+5x0ZzogIhCk767FYXW+9rakURKDVu0II3SLG3vwuGqFz5DlgswKg2pw9Z7fmIQ+hUwY9+MWfMy5PrOvMh34BuFTruuM4f3+algL8Y0vYBlG983qzPO0sd9DwnAw+o65SYFsYzyV56KlUx0cDBw8LD
+      Order: 05000000080000000c0000000400000004000000050000000700000008000000080000000c0000000c0000000d0000000c0000000d0000000e000000
+      Key: 194
+    AppleTangle:
+      Data: t7LetOa1j7SNgofRgIKXhtHXtZcsWPqmsU6hUV2LUu9QJqCnlXMlKKik5+H28O3i7efl8OGk9Ovo7ef98Ozr9u3w/bWStJCCh9GAh5eJxfSrtAVHgoyvgoWBgYOGhrQFMp4FN/To4aTW6+vwpMfFtJqTibSytLC2tAaAP7QGhyckh4aFhoaFhrSJgo25ouOkDrfuc4kGS1pvJ6t91+7f4OMLjDCkc08oqKTr9DK7hbQIM8dLERr+iCDDD99QkrO3T0CLyUqQ7VW0lYKH0YCOl47F9PTo4aTN6ueqtYGEhwaFi4S0BoWOhgaFhYRgFS2Nsba1sLS3st6TibextLa0vba1sLTB+pvI79QSxQ1A8OaPlAfFA7cOBarEInPDyfuM2rSbgofRmaeAnLSSTZ32cdmKUfvbH3ahhz7RC8nZiXXz86rl9PTo4arn6+mr5fT06OHn5QSQr1TtwxDyjXpw7wmqxCJzw8n7mwEHAZ8ducOzdi0fxAqoUDUUllyyHcip/DNpCB9Yd/MfdvJW87TLRTG+KXCLioQWjzWlkqrwUbiJX+aS/rQGhfK0ioKH0ZmLhYV7gICHhoUPnQ1afc/ocYMvprSGbJy6fNSNV0Tnt/NzvoOo0m9ei6WKXj73ncsx6OGkzernqrWitKCCh9GAj5eZxfSAgpeG0de1l7SVgofRgI6XjsX09Dpw9x9qVuCLT/3LsFwmun38e+9MpMfFtAaFprSJgo2uAswCc4mFhYXq4KTn6+rg7fDt6+r3pOvipPH34V2y+0UD0V0jHT22xn9cUfUa+iXW8O3i7efl8OGk5v2k5er9pPTl9vCbFV+aw9RvgWna/QCpb7Im08jRaKTr4qTw7OGk8Ozh6qTl9PTo7eflorSggofRgI+XmcX09OjhpMfh9vCCtIuCh9GZl4WFe4CBtIeFhXu0maBmb1Uz9FuLwWWjTnXp/GljMZOTNbTcaN6AtgjsNwuZWuH3e+Pa4TjNXPIbt5DhJfMQTamGh4WEhScGheCxp5HPkd2ZNxBzchgaS9Q+RdzUM585F8aglq5Di5kyyRja50zPBJML9wXkQp/fjasWNnzAzHTkvBqRcYNo+b0HD9ekV7xANTsey47ve694jNq0BoWVgofRmaSABoWMtAaFgLT06OGkx+H28O3i7efl8O3r6qTF8dbh6O3l6ufhpOvqpPDs7fek5+H2BoWEgo2uAswCc+fggYW0BXa0roKLGbl3r82snkx6SjE9il3amFJPud0jgY34k8TSlZrwVzMPp7/DJ1Hr5ujhpPfw5erg5fbgpPDh9un3pOXt4u3n5fDt6+qkxfHw7Ov27fD9taTl6uCk5+H28O3i7efl8O3r6qT0Lyf1FsPX0UUrq8U3fH9n9EliJ8j25efw7efhpPfw5fDh6eHq8PeqtK4CzAJziYWFgYGEtOa1j7SNgofRkrSQgofRgIeXicX09OjhpNbr6/CCh9GZioCSgJCvVO3DEPKNenDvCYmCja4CzAJziYWFgYGEhwaFhYTY/aTl9/fx6eH3pOXn5+H08OXq5+H7xSwcfVVO4hig75VUJz9gn65Hm4yvgoWBgYOGhZKa7PDw9Pe+q6vz1C4OUV5geFSNg7M08fGl
+      Order: 08000000360000002c00000005000000250000000600000008000000380000001500000012000000120000000e00000038000000190000001f0000001300000024000000200000003100000030000000170000001c00000024000000390000001c0000002c000000320000002c0000002b0000003a000000270000003000000029000000310000003a00000035000000320000002c000000390000003b0000003700000033000000310000002c000000390000003a000000320000003400000031000000310000003a000000390000003a00000036000000380000003b0000003a0000003b0000003b0000003b0000003c000000
+      Key: 132
+    AppleStoreKitTestTangle:
+      Data: 6M+W/NNqW8ANGKhFM2l5guqyERVnYG9rMBcMEQYoChdSclNsZWA2Z6wbzz7ZXTwzSD9K776htEl0vEHXp8po0KwBbJjX35S45z1LiCRuko5u2FvzCGWnn26G9jOu8qvZRpc7qt6jtX4j/TTaW/MUFTGxyygTDdsEfnBiYpxnZlNgYmKcU21lYDZ+bGJinGdnYGFh51N1ZWA2fkZiYpxnb1M8UnJTbGVgNmdgb2swFwwRBigKIsYdau7ZXl6uEzS7joy2uRSr8Gco8Nhpm8JCXasCukerPXwWXbnwuFNpZWtIZWJmZmRgYFNuZWpJ5SvlAMj0+UigSbuz0YK2OW5aeAwES8pvazAXDBEGKAoXUmhTamVgNmdlcLAVc5GTCo+uAfoSmgPp5ytbp97oSeUr5ZRuYmJoZmNTPFJyU2xlYDa0hxvLzMsOxKK5C04Fr6xKaDNPgDAXDBEGKAoXU310blFTU1dTUlJUYTYwUnRTdmVqSeUr5ZRuYmpidWtoU2plYDZnZXBhNjBSdFN2ZWpJ5X+MausbBq3ike4RhGR5DUVxlFHSY1PhYmlh4WJiY7gc819PEGy49EUDFVQxj5zPej5vdkzpbJbqq7RIfmhaL6gsDaPQPNT22drLPikXyIwM5hsrraOmcXIJbG/NTGapDBkHHENSefLj2tyGb6hf2G0nAUWZZ0rVKhdSclNsZWA2Z2lvazAXDBEGKAoXoyRLKIg5okhqNU/GyWpgGFFSv4uEDIN4hW4LrkYNoBVrlilozRkXX/qY0Ok2/Ix+S9s8SbIQ/FYkVNglaW9rMBcMEQYoChdSclNsZWA2Z2gERtrID1AGzruh+RsrbIqvokRupXHgteQbDvrePdBpg/utlYmg7Q4KK+WUbmJqYnVrMBcMEQYoChdT4WKUbmJiaGZjYOFiYmPRY4NfkouKAUFTbmVqSeUr5ZRuYmJiZmNg4WJsUnJTbGVgNmdob2swFwwRBigKF1JPFoUv0nGwnoB8PW4e2zu0wx+HHKwHXw7jOlDvqVVlSXJ47iqta5wFoZiFPHGiYWBiY2LAWFNaU2xlYDaI1CPiXuReEzKypz7uxr8cCTt5vVPhYBdT4WE/w2BhYmFhYmJTbmVqVlFQVjl0bldTU1BRVFJUVlFQVjnvghK4KSaQTnr1YDXixSeNFhQ4MH2PSPJmxF4s
+      Order: 1300000002000000190000001200000017000000200000001c0000001d00000008000000150000000f0000001e000000280000001700000022000000190000001a0000001c000000200000001e00000016000000220000002b0000002b000000260000001a00000022000000250000001c0000002100000020000000230000002900000028000000230000002b0000002b000000270000002b000000270000002a000000290000002a0000002b0000002c000000
+      Key: 99
+  _facebookAutoInitialization: 0
+  _adjustTokensAndroid:
+    m_keys:
+    - cpa_condition_met
+    - cpe_n_all
+    - in_app_purchase
+    - in_app_refunded
+    - onboarding_game_100_end
+    - onboarding_game_10_end
+    - onboarding_game_150_end
+    - onboarding_game_15_end
+    - onboarding_game_1_end
+    - onboarding_game_1_start
+    - onboarding_game_200_end
+    - onboarding_game_20_end
+    - onboarding_game_250_end
+    - onboarding_game_25_end
+    - onboarding_game_2_end
+    - onboarding_game_300_end
+    - onboarding_game_30_end
+    - onboarding_game_350_end
+    - onboarding_game_400_end
+    - onboarding_game_40_end
+    - onboarding_game_500_end
+    - onboarding_game_50_end
+    - onboarding_game_5_end
+    - onboarding_game_600_end
+    - onboarding_game_700_end
+    - onboarding_game_75_end
+    - purchase
+    - subscription_billing_retry_entered
+    - subscription_canceled
+    - subscription_event
+    - subscription_expired
+    - subscription_refunded
+    - subscription_renewed
+    - subscription_started
+    m_values:
+    - njuws3
+    - kquchg
+    - 3np6k3
+    - 1ttsnd
+    - ltlfys
+    - 846c74
+    - ewyxnx
+    - udxbao
+    - s9u7xq
+    - 8xi92a
+    - 5eta9c
+    - 5zrpo9
+    - vyh84j
+    - 39e16h
+    - m404y5
+    - ddtazg
+    - adkxl8
+    - 4hw67q
+    - 5gfs68
+    - 185tht
+    - f3wjg3
+    - r86jvc
+    - l20b41
+    - 5d1kbk
+    - b56b0j
+    - 9f003y
+    - ct0yex
+    - oo0cyz
+    - bokhxo
+    - rddwh6
+    - egdrws
+    - u0grmq
+    - hfjtnr
+    - afwdlb
+  _adjustTokensIOS:
+    m_keys:
+    - cpa_condition_met
+    - cpe_n_all
+    - in_app_purchase
+    - onboarding_game_100_end
+    - onboarding_game_10_end
+    - onboarding_game_150_end
+    - onboarding_game_15_end
+    - onboarding_game_1_end
+    - onboarding_game_1_start
+    - onboarding_game_200_end
+    - onboarding_game_20_end
+    - onboarding_game_250_end
+    - onboarding_game_25_end
+    - onboarding_game_2_end
+    - onboarding_game_300_end
+    - onboarding_game_30_end
+    - onboarding_game_350_end
+    - onboarding_game_400_end
+    - onboarding_game_40_end
+    - onboarding_game_500_end
+    - onboarding_game_50_end
+    - onboarding_game_5_end
+    - onboarding_game_600_end
+    - onboarding_game_700_end
+    - onboarding_game_75_end
+    - purchase
+    - subscription_billing_retry_entered
+    - subscription_canceled
+    - subscription_event
+    - subscription_expired
+    - subscription_refunded
+    - subscription_renewed
+    - subscription_started
+    m_values:
+    - lk6ovs
+    - vh1tpi
+    - t18m7q
+    - h2cl6v
+    - qhxx6r
+    - j1v1a1
+    - ntwpy8
+    - 4mqst4
+    - 6qhyfz
+    - 448c18
+    - qyfenw
+    - cb8whb
+    - kyys3p
+    - kzd452
+    - ghcz4n
+    - rjm3v9
+    - vb0otk
+    - w7fa5s
+    - a1jg4k
+    - p18w4z
+    - tzzllp
+    - yfdnhk
+    - lw1fay
+    - r9sgjc
+    - nz7322
+    - 24i2pz
+    - ot4csd
+    - 906ezs
+    - cu5h0q
+    - iqtatm
+    - qel9bo
+    - ng28bv
+    - bcwh4f
+  _supportedLanguages: 0a0000000e000000220000001e0000000f0000001b000000

@@ -1,0 +1,39 @@
+syntax = "proto3";
+package com.severex.cross.word.puzzle.logic;
+
+option csharp_namespace = "";
+
+message UserData {
+
+    string UserId = 1;
+    string UserName = 2;
+    
+    int32 TotalLevels = 3;
+
+    //все для туториальных флагов - маска
+    uint32 TutorialId = 4;
+
+    //какой-то функционал для отображения языков - если нет его в приложении
+    uint32 LangOffersId = 5;
+    
+    uint32 Modes = 6;
+    FontSize fontSize = 7;
+    map<int32, KeyboardType> KeyboardTypes = 8;
+    
+    //free hint
+    int64 TimeGiveFreeHint = 9;
+}
+
+enum FontSize
+{
+    Default = 0;
+    Middle = 1;
+    Large = 2;
+}
+
+enum KeyboardType
+{
+    QWERTY = 0;
+    QWERTZ = 1;
+    AZERTY = 2;
+}

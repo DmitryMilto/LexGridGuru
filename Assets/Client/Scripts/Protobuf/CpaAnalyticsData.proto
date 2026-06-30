@@ -1,0 +1,12 @@
+syntax = "proto3";
+package com.severex.cross.word.puzzle.logic;
+
+option csharp_namespace = "";
+
+import "google/protobuf/timestamp.proto";
+
+message CpaAnalyticsData {
+    repeated google.protobuf.Timestamp completedDates = 1;
+    google.protobuf.Timestamp currentDate = 2;
+    int32 todayCompletedLevelsCount = 3;
+}

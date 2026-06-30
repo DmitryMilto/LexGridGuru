@@ -1,0 +1,19 @@
+syntax = "proto3";
+package com.severex.cross.word.puzzle.logic;
+
+option csharp_namespace = "";
+
+import "google/protobuf/timestamp.proto";
+
+message DailyChallengeProgressData {
+    google.protobuf.Timestamp lastThemeCompletedDay = 1;
+    int32 todayCompletedThemes = 2;
+    repeated DailyChallengeCompletedTheme completedThemes = 3;
+}
+
+message DailyChallengeCompletedTheme{
+    string name = 1;
+    int64 key = 2;
+    int32 rankPoints = 3;
+    string groupKey = 4;
+}

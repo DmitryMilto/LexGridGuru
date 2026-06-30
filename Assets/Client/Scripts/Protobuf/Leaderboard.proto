@@ -1,0 +1,32 @@
+syntax = "proto3";
+package com.severex.cross.word.puzzle.logic;
+
+option csharp_namespace = "";
+
+import "google/protobuf/timestamp.proto";
+
+enum RankType{
+    RANG_BRONZE = 0;
+    RANG_SILVER = 1;
+    RANG_GOLD = 2;
+}
+
+message LeaderBoardDataProgress {
+    repeated LeaderBoardBotData Bots = 1;
+    LeaderBoardUserData User = 2; // Данные пользователя`
+    google.protobuf.Timestamp LastUpdate = 3; // Время последнего обновления
+}
+
+message LeaderBoardBotData{
+    int32 Id = 1;      // Число от 1 до 150
+    int32 MaxTopics = 2;    // Максимум тем за день
+    int32 CurrentTopics = 3;
+    int32 Score = 4;
+    RankType Rank = 5;
+}
+
+message LeaderBoardUserData{
+    int32 CurrentTopics = 1;
+    int32 Score = 2;
+    RankType Rank = 3;
+}

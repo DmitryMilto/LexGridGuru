@@ -1,0 +1,21 @@
+{
+    "name": "Severex.RateUs",
+    "rootNamespace": "",
+    "references": [
+        "VContainer",
+        "UniTask",
+        "Severex.Core",
+        "Google.Play.Review",
+        "Google.Play.Common",
+        "Severex.Cheats"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

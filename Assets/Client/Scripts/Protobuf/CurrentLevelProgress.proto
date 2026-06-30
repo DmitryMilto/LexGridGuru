@@ -1,0 +1,20 @@
+syntax = "proto3";
+package com.severex.cross.word.puzzle.logic;
+
+option csharp_namespace = "";
+
+message ThemeLevelProgressData{
+    repeated int32 completedLettersIndexes = 1;
+    map<int32, string> filledLetters = 2;
+    int32 caretLetterIndexInWord = 3;
+    int32 wordIndex = 4;
+    bool wasStarted = 5;
+    int32 countOfLevelRestarts = 6;
+    int32 mistakes = 7;
+
+    // analytics data
+    int32 TimeSpent = 8;
+    string RestartReason = 9;
+    bool IsRestart = 10;
+    int32 TotalWrongLetters = 11;
+}

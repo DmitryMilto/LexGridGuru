@@ -1,0 +1,44 @@
+syntax = "proto3";
+package com.severex.cross.word.puzzle.logic;
+
+option csharp_namespace = "Client.Protobuf";
+
+import "google/protobuf/timestamp.proto";
+
+message ActualThemesList{
+    repeated ThemeData ThemesData = 1;
+}
+
+message ThemeData {
+    int64 key = 1;
+    string name = 2;
+    int32 prior = 3;
+    repeated ThemeLevel levels = 4;
+    google.protobuf.Timestamp lastUpdate = 5;
+    bool hasLargeIcon = 6;
+    bool isLooped = 7;
+    optional string groupKey = 8;
+    
+    // for migration to RN
+    optional int32 expectedIndex = 9;
+    optional int32 loopedIndex = 10;
+}
+
+// Базовый уровень
+message ThemeLevel {
+    int64 key = 1;                       // Уникальный ключ уровня
+    int32 prior = 2;                     // Приоритет уровня
+    string phrase = 3;                   // Фраза уровня
+    string solution = 4;                 // Решение уровня
+    repeated ThemeLevelWord words = 5; // Список слов уровня
+    google.protobuf.Timestamp lastUpdate = 6;                // Время последнего обновления (Unix timestamp)
+    bool hasFactImg = 7;                // Есть ли факт-картинка
+    bool hasFactTabImg = 8;          // Есть ли факт-картинка для планшета
+    repeated string solutionOpenSymbols = 9; // Открытые символы в solution (опционально)
+}
+
+message ThemeLevelWord {
+    string question = 1; // Вопрос к слову
+    string word = 2;     // Слово-ответ
+    repeated string openSymbols = 3;     // открытые символы в слове (опционально)
+}

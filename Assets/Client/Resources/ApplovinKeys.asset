@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae17686d72f4043acb2b8270a8958f0c, type: 3}
+  m_Name: ApplovinKeys
+  m_EditorClassIdentifier: 
+  _applovinSdkKey: IVVsmqL8VehWUJoNHwnzdgVDuFn-DiDVDiLzXh61KoTp6KANEyKtcq4V4sUIZhonO8kxqqy8cUyiq6532PwfE_
+  _enableVerboseLogging: 0
+  _isMuted: 1
+  _androidConfig:
+    Banner: da3cb35f64c4fc0d
+    Inter: e58c5ebd43b27d0a
+    Rewarded: b347441a51326d1c
+  _iosConfig:
+    Banner: 41a324711ffd9698
+    Inter: 278e381d9c134c6c
+    Rewarded: 08a75397d55f0b55
+  _testDevices: []
+  _setDeviceAsTestAutomatically: 0

@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 250716ced6c84088a1e5ec852a95d036, type: 3}
+  m_Name: PurchasingModuleConfig
+  m_EditorClassIdentifier: Severex.Purchasing::Severex.Purchasing.PurchasingModuleConfig
+  IsEnabled: 1
+  PurchaseValidationTangles:
+    GooglePlayTangle:
+      Data: pCeA4Q6iQJ0od+f/QZz/aSQYGuhcxQdZvwrjkTru+YyIujs4FjrAOWROyC0u8tcklI8hUfHjd157yZBq2bPUr9toCJu2zDH0rYLiPqhrtl0qXbbPQvVCM0oEMenifF2HsqrePfJAw+Dyz8TL6ESKRDXPw8PDx8LB5uDryweseOSkFpTnx9wz3d0JbzNAw83C8kDDyMBAw8PCLhbOWLK2SaPfZ8FZJINH8/0h7M1uLvMyoV3JvT+5x0ZzogIhCk767FYXW+9rakURKDVu0II3SLG3vwuGqFz5DlgswKg2pw9Z7fmIQ+hUwY9+MWfMy5PrOvMh34BuFTruuM4f3+algL8Y0vYBlG983qzPO0sd9DwnAw+o65SYFsYzyV56KlUx0cDBw8LD
+      Order: 05000000080000000c0000000400000004000000050000000700000008000000080000000c0000000c0000000d0000000c0000000d0000000e000000
+      Key: 194

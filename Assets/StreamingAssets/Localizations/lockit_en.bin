@@ -1,0 +1,1500 @@
+
+
+bot_1Fletcher
+
+bot_2Markus Davies
+
+bot_3Chester
+
+bot_4NovaShadow111
+
+bot_5	Erik Lara
+
+bot_6Abdullah
+
+bot_7
+vortex2001
+
+bot_8puzzle11
+
+bot_9Amelie
+
+bot_10theshadow1968
+
+bot_11Infinite Crypt
+
+bot_12riddle69
+
+bot_13SoccerNaybor
+
+bot_14Ehsan Pruitt
+
+bot_15Coverst
+
+bot_16Aneesa Buck
+
+bot_17solver1
+
+bot_18Cheetah
+
+bot_19HunterSkunky
+
+bot_20questsolver
+
+bot_21Barney Calhoun
+
+bot_22Fox
+
+bot_23Stamaha
+
+bot_24Lemur
+
+bot_25Goofyrd
+
+bot_26
+Elephant01
+
+bot_27Poppie
+
+bot_28Junior
+
+bot_29Panda
+
+bot_30whispershadow
+
+bot_31Norma
+
+bot_32Darcey
+
+bot_33
+Solver1999
+
+bot_34ChikDot
+
+bot_35questmaster1
+
+bot_36Lion
+
+bot_37puzzlepuzzler
+
+bot_38cipher
+
+bot_39
+GotReptile
+
+bot_40Hugo
+
+bot_41Velma Horne
+
+bot_42	Chameleon
+
+bot_43Leopard
+
+bot_44VitalBee
+
+bot_45Alexia Lucas
+
+bot_46Lennon
+
+bot_47LimeTary
+
+bot_48mindpuzzler
+
+bot_49Clownia
+
+bot_50
+true brain
+
+bot_51FinalChiquita
+
+bot_52Infinite Pixel
+
+bot_53Sulayman
+
+bot_54Faith
+
+bot_55Bianca Woods
+
+bot_56cipherpuzzler
+
+bot_57RiddleNumberOne
+
+bot_58	ZenRiddle
+
+bot_59master of Zephyr
+
+bot_60
+shadow1968
+
+bot_61mind puzzler
+
+bot_62mindme
+
+bot_63Monkey
+
+bot_64
+FourPhobic
+
+bot_65
+Yusra Sims
+
+bot_66Tiger
+
+bot_67
+BrainBrain
+
+bot_68ShadowGenius1
+
+bot_69
+The Zephyr
+
+bot_70	brain7643
+
+bot_71Kadie Tyler
+
+bot_72RightPop
+
+bot_73logiccc
+
+bot_74Leonard Griffith
+
+bot_75Blacked
+
+bot_76Hassan Bush
+
+bot_77Rhino
+
+bot_78riddleme
+
+bot_79Jasper
+
+bot_80AmericaMitzi
+
+bot_81Synther
+
+bot_82	Lilia Fry
+
+bot_83Tatiana
+
+bot_84Salman Arroyo
+
+bot_85Python
+
+bot_86beyondnova1
+
+bot_87Hamish
+
+bot_88	Dana Pugh
+
+bot_89Farrah
+
+bot_90Sylvia
+
+bot_91PixelWhisper
+
+bot_92
+NekoWolfie
+
+bot_93Carys
+
+bot_94CodeShadowQuest
+
+bot_95Squirrel
+
+bot_96Zac
+
+bot_97EnigmaNumberOne
+
+bot_98
+Scorpionte
+
+bot_99Anteater
+
+bot_100Encented
+
+bot_101	Fichexact
+
+bot_102whisper1984
+
+bot_103
+MarcsKitty
+
+bot_104Joshua
+
+bot_105Rosalie Stevenson
+
+bot_106
+Discoverat
+
+bot_107TrickMystery
+
+bot_108Nova1990VersusCrypt8
+
+bot_109Susannah
+
+bot_110Kangaroo
+
+bot_111EchoEcho
+
+bot_1121whispergenius
+
+bot_113BeyondCrypt
+
+bot_114Turtle
+
+bot_115Playergy
+
+bot_116	Thea Horn
+
+bot_117CodeEcho
+
+bot_118Dolphin
+
+bot_119
+TheCrypt8O
+
+bot_120thebestpuzzler
+
+bot_121Steffan
+
+bot_122Fergus
+
+bot_123Nersectb
+
+bot_124	Angeliche
+
+bot_125Penguin
+
+bot_126
+Zayd Hicks
+
+bot_127Alma
+
+bot_128Capybara
+
+bot_129	Logic1968
+
+bot_130crypt8OfQuantum
+
+bot_131zenme
+
+bot_132Maria
+
+bot_133Elephant
+
+bot_134Agnes
+
+bot_135Platypus
+
+bot_136Lentrote
+
+bot_137Ibex
+
+bot_138zephyr0Plus
+
+bot_139KnightCooled
+
+bot_140Kate1
+
+bot_141Dante
+
+bot_142Beatrix
+
+bot_143
+Juan Mejia
+
+bot_144Ezekiel
+
+bot_145Planten
+
+bot_146cryptQuantum
+
+bot_147Kitty Turner
+
+bot_148Evie
+
+bot_149	Elisabeth
+
+bot_150mindfulness
+
+user_1Anteater
+
+user_2Bear
+
+user_3Capybara
+
+user_4	Chameleon
+
+user_5Cheetah
+
+user_6
+Chinchilla
+
+user_7Lion
+
+user_8Dolphin
+
+user_9Panda
+
+user_10Fox
+
+user_11Python
+
+user_12Hedgehog
+
+user_13Cheetah
+
+user_14Ibex
+
+user_15Iguana
+
+user_16Kangaroo
+
+user_17Koala
+
+user_18Lemur
+
+user_19Leopard
+
+user_20Lion
+
+user_21Raccoon
+
+user_22Panda
+
+user_23Penguin
+
+user_24Platypus
+
+user_25Dolphin
+
+user_26Rabbit
+
+user_27Raccoon
+
+user_28	Chameleon
+
+user_29Squirrel
+
+user_30Tiger
+
+user_31Ibex
+
+user_32Wolf
+
+user_33Wombat
+#
+connection_titleConnection lost
+:
+connection_text'Please, check your internet connection.
+
+connection_butContinue
+
+got_itGot it!
+
+	start_but
+Start game
+
+continue_butContinue game
+0
+mistakes_popup_titleSome words are incorrect
+
+purchase_reviews{0} Reviews
+ 
+mistakes_popup_watch1 Review
+
+watch_adWatch ad
+}
+mistakes_many_with_choice`There are {0} on this level. Pick the best option to review the level and find all the mistakes.
+v
+mistakes_one_with_choiceZThere is {0} on this level. Pick the best option to review the level and find the mistake.
+Y
+mistakes_manyHThere are {0} on this level. Review the level and find all the mistakes.
+R
+mistakes_oneBThere is {0} on this level. Review the level and find the mistake.
+
+mistakeMistake
+
+mistakesmistakes
+
+restart_levelRestart level
+
+review_levelReview level
++
+no_mistakes_popup_titleReview completed
+2
+no_mistakes_popup_text_1All correct! Good job!
+.
+no_mistakes_popup_text_2No mistakes found!
+(
+purchase_reviews_titleTop up reviews
+$
+purchase_hints_titleTop up hints
+
+purchase_hints	{0} Hints
+
+purchase_watch_hint1 Hint
+1
+purchase_rememberRemember my choice for today
+#
+delete_data_complete_titleDone!
+|
+delete_data_complete_text_Your data, including game progress, purchases, and account info, has been successfully deleted.
+
+okOk
+1
+delete_data_confirm_titleConfirmation request
+b
+delete_data_confirm_textFAre you sure you want to continue? Your current progress will be lost.
+(
+delete_data_confirm_butYes, I'm sure
+
+cancelCancel
+€
+delete_data_no_connectioncYour account cannot be deleted due to unexpected error. Please check your connection and try again.
+#
+delete_data_titleDelete account
+
+delete_data_text|By pressing "Delete" you will permanently delete your current game progress and all your account information with purchases.
+
+deleteDelete
+
+settings_titleSettings
+
+settings_homeHome screen
+!
+settings_restartRestart level
+
+settings_soundSound
+
+settings_vibro	Vibration
+
+settings_no_ads
+Remove ads
+$
+settings_restoreRestore purchase
+$
+settings_privacyPrivacy settings
+#
+settings_supportContact support
+ 
+privacy_policyPrivacy policy
+!
+privacy_termsTerms of service
+ 
+privacy_deleteDelete account
+Z
+
+tutorial_1LAnswer the clues to break the code and reveal a quote of an interesting fact
+-
+
+tutorial_2Fill in the cells with the word
+5
+
+tutorial_3'Write the word {0} as the second answer
+=
+tutorial_3_updated'Write the word {0} as the second answer
+:
+
+tutorial_4,If you get stuck, try tapping the {0} button
+
+tutorial_4_highlightedHint
+9
+
+tutorial_5+Complete the word {0} right in the Solution
+
+	win_titleCongratulations!
+
+
+next_theme
+Next theme
+
+
+next_levelNext
+
+classic_modeClassic mode
+
+
+relax_mode
+Relax mode
+
+levelLevel
+
+daily_levelsDaily levels
+
+
+levels_tabLevels
+
+trophies_tabTrophies
+
+trophy_levels
+{0} levels
+
+trophy_levels_1
+{0} levels
+
+trophy_levels_2
+{0} levels
+
+stats
+Statistics
+
+shopShop
+
+continueContinue
++
+no_internet_titleNo Internet connection
+p
+no_internet_text\You need to be online to access todayâ€™s levels. Please check you connection and try again.
+
+no_internet_but	Try again
+
+current_themeCurrent:
+
+
+gdpr_titleImportant notice
+È
+	gdpr_textºPlease read and accept our {0} and {1} which explains how we collect, use and process your information, the privacy rights available to you, and sets the terms of use of the application.
+
+
+gdpr_termsTerms of service
+
+gdpr_privacyPrivacy policy
+
+acceptAccept
+"
+clues_and_wordsClues and Words
+ 
+today_goals_overTo the Moon!
+
+doneDone!
+
+pointsPoints
+ 
+nobody_thereNobody there yet
+,
+nobody_there_alreadyNobody there already
+
+
+enter_nameEnter your name
+
+saveSave
+$
+completed_levelsCompleted levels
+
+solved_wordsSolved words
+"
+thematic_levelsThematic levels
+
+monthMonth
+$
+levels_completedLevels completed
+
+ofof
+
+day_0SUN
+
+day_1MON
+
+day_2TUE
+
+day_3WED
+
+day_4THU
+
+day_5FRI
+
+day_6SAT
+
+month_0January
+
+month_1February
+
+month_2March
+
+month_3April
+
+month_4May
+
+month_5June
+
+month_6July
+
+month_7August
+
+month_8	September
+
+month_9October
+
+month_10November
+
+month_11December
+
+
+getGet
+
+	free_hint	Free hint
+
+expert_passExpert Pass
+2
+cont_with_expert_passContinue with Expert Pass
+Q
+benefit_points?50 additional points for completing Challenge of the day themes
+-
+benefit_hints{0} hints for you right away
+I
+benefit_hints_and_reviews,{0} hints and {1} reviews for you right away
+E
+benefit_daily_hints.Up to {0} hints are granted every day you play
+a
+benefit_daily_hints_and_reviews>Up to {0} hints and {1} reviews are granted every day you play
+:
+benefit_unlock_days#Enjoy ad-free unlocked Daily levels
+H
+benefit_unlock_levels/Get 2 extra levels for each day in Daily levels
+
+benefit_ads
+Remove ads
+H
+sub_description5Subscribe for {0} with auto-renewals. Cancel anytime.
+
+sub_price_format{0}/week
+
+special_offerSpecial offer
+ï
+special_offer_descr×Ads allow us to keep our game free for all users and continue to create new content. 
+
+By purchasing our special offer, you'll enjoy an ad-free experience while helping us to regularly upgrade and maintain the game.
+
+special_offer_ads_1Remove
+
+special_offer_ads_2Ads
+
+hintsHints
+
+reviewsReviews
+
+claimClaim
+B
+trophy_text3You've completed {0} in {1}! Claim your trophy now!
+*
+unlock_extra_levelsUnlock extra levels
+2
+more_with_expert_passGet more with Expert Pass
+
+daily_bonusDaily bonus
+>
+daily_hints/You've got {0} hints for today. Claim them now!
+B
+daily_reviews1You've got {0} reviews for today. Claim them now!
+Z
+daily_hints_and_reviews?You've got {0} hints and {1} reviews for today. Claim them now!
+
+relaxrelax
+
+classicclassic
+4
+notification_1_titleWonder what to do next? ğŸ˜Š
+L
+notification_1_body5Challenge your mind and increase your vocabulary ğŸ¤“
+7
+notification_2_titleDon't miss a curious fact! ğŸ˜±
+A
+notification_2_body*Train your brain and find out thatâ€¦ ğŸ§
+=
+notification_3_title%Can you solve it with one guess? ğŸ˜
+R
+notification_3_body;Take on fascinating brain teasers and test your memory ğŸ˜‰
+3
+notification_4_titleTake a break and relax ğŸ˜Œ
+G
+notification_4_body0Find out interesting facts by solving words ğŸ¤©
+7
+promt_notification_1_titleHung up on a riddle? ğŸ¤”
+B
+promt_notification_1_body%Try "{0}" for the "{1}" question ğŸ‘
+=
+promt_notification_2_titleNeed help with a question? ğŸ˜Š
+a
+promt_notification_2_bodyD"{0}" should definitely fit in the answer to the "{1}" question ğŸ˜‰
+7
+promt_notification_3_titleHold on to a puzzle? ğŸ¤“
+O
+promt_notification_3_body2See if you can use "{0}" for the "{1}" riddle ğŸ¤
+8
+promt_notification_4_titleOn a puzzle, hang up? ğŸ§
+U
+promt_notification_4_body8Check if "{0}" suits the answer to the "{1}" riddle ğŸ’¡
+=
+notification_free_hint_titleYour Free Hint is ready! ğŸ
+<
+notification_free_hint_bodyHurry up and get it now! ğŸ’¥
+'
+settings_languageLanguage of levels
+
+applyApply
+
+lang_enEnglish
+
+lang_pt
+Portuguese
+¸
+lang_switch_descr¢By clicking â€œApplyâ€ you will switch to the levels in the selected language. Your game progress in the current language will be saved. Do you want to continue?
+ƒ
+lang_switch_no_connectionfYou need to be online to update the language of the levels. Please check you connection and try again.
+-
+regular_titleDefinitions: Clues and Words
+R
+regular_tip_1ACome up with an <b>Answer</b> to the clue in the <b>Question.</b>
+z
+regular_tip_2iFor an example the word <b>Era</b> is an answer to the clue <b>A long and distinct period of history.</b>
+(
+synonyms_titleSynonyms: Find Similar
+i
+synonyms_tip_1WCome up with an answer that is <b>Synonymous</b> with the words in the <b>Question</b>.
+m
+synonyms_tip_2[For an example the word <b>Simple</b> is an answer to the clue <b>Plain, Easy, Obvious</b>.
++
+antonyms_titleAntonyms: Think Different
+g
+antonyms_tip_1UCome up with an answer that is <b>Antonyms</b> with the words in the <b>Question</b>.
+n
+antonyms_tip_2\For an example the word <b>Light</b> is an answer to the clue <b>Darkness, Shade, Night</b>.
+/
+compose_3_titleCompose: Three + Three = One
+-
+compose_4_titleCompose: Four + Four = One
+n
+compose_4_tip_1[Come up with an answer that is <b>Composed</b> of the letters of the <b>Question words</b>.
+i
+compose_4_tip_2VFor an example the word <b>Material</b> is an answer to the puzzle <b>MAIL + TEAR</b>.
+e
+compose_3_tip_2RFor an example the word <b>Accept</b> is an answer to the puzzle <b>ACC + PTE</b>.
+
+new_lang_titleHooray!
+©
+new_lang_descr–Portuguese levels have been added to Crostic Guru! You can choose the language of levels later in Settings or by tapping â€œChoose languageâ€œ button.
+ª
+new_lang_descr_template{} levels have been added to Crostic Guru! You can choose the language of levels later in Settings or by tapping â€œChoose languageâ€œ button.
+!
+new_lang_applyChoose language
+&
+new_lang_skipContinue with English
+*
+new_lang_skip_templateContinue with {}
+
+lang_frFrench
+
+lang_esSpanish
+
+lang_ruRussian
+
+lang_deGerman
+
+lang_itItalian
+
+	plus_hint+1 Hint
+S
+airplane_mode_levels_text6Please turn off Airplane Mode to load the next levels.
+š
+no_connection_levels_text}You need to be online to load the next levels. Please check your internet connection or turn off Airplane Mode and try again.
+
+try_later_button	Try later
+&
+loading_levels_titleLoading levels
+i
+loading_levels_textRWe are loading the next levels. Please wait a few seconds to complete the loading.
+U
+airplane_mode_hint_text:Please turn off Airplane Mode to watch a video for a hint.
+
+no_connection_hint_textYou need to be online to watch a video for a hint. Please check your internet connection or turn off Airplane Mode and try again.
+"
+no_video_titleNo video to show
+R
+no_video_textAWe are trying to load a video. Please try again in a few seconds.
+]
+airplane_mode_delete_text@Please turn off Airplane Mode to continue deleting your account.
+b
+airplane_mode_language_textCPlease turn off Airplane Mode to update the language of the levels.
+¥
+no_connection_delete_text‡You need to be online to continue deleting your account. Please check your internet connection or turn off Airplane Mode and try again.
+ª
+no_connection_language_textŠYou need to be online to update the language of the levels. Please check your internet connection or turn off Airplane Mode and try again.
+
+font_size_title	Font size
+
+font_size_normalNormal
+
+font_size_mediumMedium
+
+font_size_largeLarge
+ 
+save_and_closeSave and close
+
+	free_packFree
+
+pack_puzzles{0} puzzles
+
+	pack_doneDone
+
+see_allSee all
+
+see_all_packsSee all packs 
+
+theme_packsTheme packs
+
+
+your_packs
+Your packs
+
+	your_pack	Your pack
+
+pack_levelsPack levels
+
+pack_buyBuy now for {0}
+!
+pack_buy_without_priceBuy now
+
+	pack_moreGet more
++
+packs_tutor_titleWelcome to Theme packs
+8
+packs_tutor_clue$Solve a theme question for each clue
+)
+packs_tutor_adsNo ads during the game
+3
+packs_tutor_ads_premiumNo ads on premium levels
+:
+packs_tutor_picture#Enjoy a theme picture for each fact
+
+basic_levelsBasic levels
+
+
+exit_level
+Exit level
+"
+select_keyboardSelect keyboard
+
+keyboardKeyboard
+#
+sync_progressSync your progress
+{
+sync_choose_progress_to_applyZThere is an updated progress of your game. Choose the progress you want to apply and save.
+
+
+sync_applyApply and save
+#
+sync_confirmConfirm your choice
+x
+sync_overwrite_icloud_Are you sure you want to overwrite the progress on your device with the progress in your Cloud?
+x
+sync_overwrite_device_Are you sure you want to overwrite the progress in your cloud with the progress on your device?
+$
+sync_overwriteOverwrite progress
+
+	sync_saveSave your progress
+·
+sync_turn_icloud_drive_later–Turn on iCloud Drive sync or sync for Crostic Guru in iCloud Drive to save your progress and play on multiple devices. You can do it later in Settings
+
+sync_turn_onTurn on sync
+
+sync_turn_icloud_drivevTurn on iCloud Drive sync or sync for Crostic Guru in iCloud Drive to save your progress and play on multiple devices.
+
+sync_turn_google_drive_laternTurn on Google Drive sync to save your progress and play on multiple devices. You can do it later in Settings.
+1
+sync_turn_on_google_driveTurn on Google Drive
+o
+sync_turn_google_drive_to_saveMTurn on Google Drive sync to save your progress and play on multiple devices.
+
+
+sync_savedProgress saved
+,
+increase_reward_titleEarn extra rewards!
+1
+increase_reward_description_1Watch a video to
+/
+increase_reward_description_2earn {0} hints
+1
+increase_reward_description_2_1earn {0} hints
+1
+increase_reward_description_2_2earn {0} hints
+/
+increase_reward_description_3instead of {0}
+0
+increase_reward_increase_hintsEarn {0} hints
+2
+ increase_reward_increase_hints_1Earn {0} hints
+#
+increase_reward_get_1
+Get 1 hint
+2
+subscribe_from_shop_desc_1{0} hints, 50 points
+'
+subscribe_from_shop_desc_3	{0} hints
+7
+subscribe_from_shop_desc_2and more with Expert Pass
+
+sync_failedSync failed
+‹
+sync_unexpected_errorrWe encountered an unexpected error while trying to sync your progress. Try to sync you progress later in Settings.
+,
+sync_choose_progressChoose your progress
+¬
+sync_saved_progress”There is a saved progress of your game in your Cloud. Do you want to continue with the progress from Cloud or to start your game from the beginning?
+/
+sync_continue_form_cloudContinue from Cloud
+5
+sync_start_from_beginningStart from the beginning
+¤
+sync_are_u_sure_overwrite†Are you sure you want to overwrite the progress in your cloud with the progress on your device and start your game from the beginning?
+)
+sync_confirm_and_saveConfirm and save
+
+plus_hint_count
++{0} Hints
+
+plus_hint_count_1
++{0} Hints
+
+plus_hint_count_2
++{0} Hints
+
+hardHard
+
+
+hard_level
+Hard level
+
+
+youYou
+
+rate_us_titleRate us
+u
+rate_us_description^Do you like the game? Rate us and share your feedback to help us to make the game even better.
+
+rate_us_yesRate!
+
+
+rate_us_no	Next time
+L
+quiz_notification_1_title/You deserve a quiz ğŸ Start now and have fun!
+C
+quiz_notification_1_body'Youâ€™re such an awesome puzzle solver!
+I
+quiz_notification_2_title,Hereâ€™s a brain smashing QUIZ for you! ğŸ
+>
+quiz_notification_2_body"Good job on cracking word puzzles!
+R
+quiz_notification_3_title5Youâ€™ve been a puzzle master! Your quiz is here ğŸ
+B
+quiz_notification_3_body&Oh, wow. Your skill is impressive ğŸ¤©
+J
+quiz_notification_4_title-You must to be awarded with special quiz ğŸ
+;
+quiz_notification_4_bodyTerrific job with word puzzles!
+
+basic_levels_goalLevels
+
+any_levels_goal
+Any levels
+!
+daily_levels_goalDaily levels
+#
+themes_passed_goalThemes passed
+!
+words_solved_goalWords solved
+%
+phrases_solved_goalPhrases solved
+#
+facts_learned_goalFacts learned
+
+hints_used_goal
+Hints used
+
+today_goalsTodayâ€™s goals
+
+todays_goalsTodayâ€™s goals
+
+quizQuiz
+J
+todays_goals_description.Complete today's goals to unlock a unique Quiz
+
+	play_quiz	Play Quiz
+,
+challenge_of_the_dayChallenge of the day
+
+answerAnswer
+
+next_questionNext question
+o
+mistake_description_1VThe answer you selected is incorrect. Watch a video to try again, or restart the quiz.
+P
+mistake_description_27Once you restart the quiz, you will lose your progress.
+
+	try_again	Try again
+
+restart_quizRestart quiz
+.
+quiz_completedYou have completed the quiz!
+
+fifty_fiftyFifty-fifty
+
+quizzesQuizzes
+&
+completed_quizzesCompleted quizzes
+'
+answered_quesionsAnswered questions
+
+packsPacks
+
+hm	{0}h {1}m
+
+ms	{0}m {1}s
+
+hms{0}h {1}m {2}s
+
+in_progressIn progress
+
+achievedAchieved
+
+lockedLocked
+
+class_n	Grade {0}
+$
+candidate_expertCandidate Expert
+
+expertExpert
+
+senior_expertSenior Expert
+$
+candidate_masterCandidate Master
+
+masterMaster
+
+senior_masterSenior Master
+(
+candidate_magisterCandidate Magister
+
+magisterMagister
+"
+senior_magisterSenior Magister
+4
+senior_magister_achievedSenior Magister achieved
+.
+welcome_classesWelcome to Knowledge grades
+
+level_n	Level {0}
+
+
+more_games
+More games
+!
+classes_titleKnowledge grades
+<
+classes_progress_0&Achieve {0} by acing {1} daily quizzes
+<
+classes_progress_1&Achieve {0} by acing {1} daily quizzes
+&
+class_achieved_titleGrade achieved
+…
+$class_achieved_congratulation_mobile]Congratulations!
+You've reached {0}. Continue your journey to even greater heights of wisdom!
+…
+$class_achieved_congratulation_tablet]Congratulations! You've reached {0}. Continue your journey to even greater heights of wisdom!
+š
+highest_class_achievedÿWow, you've done it! You've reached the pinnacle of knowledge grades â€“ {0}! From now on, you're part of the elite, and your journey to enlightenment is truly inspiring.
+
+But don't forget, you can still further enhance your mastery by acing more quizzes!
+m
+class_tutor_1\Demonstrate your puzzle-solving expertise and advance through the ranks of Knowledge grades!
+\
+class_tutor_2KComplete today's goals to unlock Quizzes and solve them to raise your Grade
+Y
+class_tutor_3HKeep up your quiz-solving to attain the prestigious {0} Knowledge grade!
+6
+class_achieved$Congratulations! You've reached {0}!
+
+lang_trTurkish
+/
+basic_levels_awardComplete {N} basic levels
+Q
+basic_levels_description5Complete a number of basic levels on different topics
+-
+proper_lettering_awardFill in {N} letters
+G
+proper_lettering_description'Fill in the right letters in any levels
+%
+solved_words_awardSolve {N} words
+G
+solved_words_description+Figure out words within a field or a phrase
+*
+perfect_levels_awardPerfect {N} levels
+B
+perfect_levels_description$Complete any levels without mistakes
+6
+calendar_challange_awardFill out {N} calendar days
+[
+calendar_challange_description9Overcome a number of days in the calendar of Daily levels
+.
+calendar_challange_buttonOpen the calendar
+)
+solved_quizzes_awardSolve {N} quizzes
+W
+solved_quizzes_description9Accomplish Todayâ€™s goals to unlock and complete quizzes
+-
+solved_quizzes_buttonShow Todayâ€™s goals
+'
+days_wit_crostic_awardPlay {N} days
+G
+days_wit_crostic_description'Play a number of days with Crostic Guru
+
+closeClose
+
+hints_awardUse {N} hints
+6
+hints_description!Use a number of hints of any type
+(
+watched_videos_awardWatch {N} videos
+E
+watched_videos_description'Earn in-game rewards by watching videos
+
+awards_titleAwards
+0
+award_notificationYou've achieved the award!
+'
+awards_tutor_titleWelcome to Awards
+P
+awards_tutor_1_description2Complete tasks and earn awards as you move forward
+Z
+awards_tutor_2_description<Finish every task to garner a collection of top-tier awards!
+5
+awards_locked$Complete {0} levels to unlock Awards
+%
+awards_unlock_titleAward achieved
+t
+awards_unlock_descriptionWGreat job! You've achieved your first award on completing {0} levels - congratulations!
+$
+awards_open_buttonExplore Awards
+
+home_barHome
+
+statistics_barProgress
+
+	daily_barDaily
+
+classes_barGrade
+Z
+goals_unlockedHTodayâ€™s goals are available! Complete them all to unlock a unique Quiz
+E
+classes_locked3Complete any {0} levels to unlock Grades of mastery
+#
+classes_unlockedGrades unlocked
+‘
+classes_descriptionzCongratulations! You've unlocked the first grade of mastery: {C}. Continue your journey to even greater heights of wisdom!
+]
+classes_short_description@Congratulations! You've unlocked the first grade of mastery: {C}
+%
+classes_open_buttonExplore Grades
+L
+daily_locked<Complete any {0} levels to unlock Daily levels with trophies
+'
+daily_unlockedDaily levels unlocked
+Y
+daily_descriptionDDaily levels are available! Enjoy unique levels and achieve trophies
+)
+daily_open_buttonExplore Daily levels
+,
+daily_tutor_titleWelcome to Daily levels
+I
+daily_tutor_1_description,Engage in the Daily levels and earn trophies
+_
+daily_tutor_2_descriptionBReach the highest trophy each month and form a collection of them!
+L
+packs_locked<Complete any {0} levels to unlock Packs with theme questions
+!
+packs_unlockedPacks available
+j
+packs_descriptionUExplore levels of a new kind with Packs! Engage in playing and enjoy themed questions
+C
+packs_short_description(Explore levels of a new kind with Packs!
+"
+packs_open_buttonExplore Packs
+&
+remove_ads_purchaseForever Ad-Free
+
+gift_earn_more	Earn x{0}
+
+gift_decline_more
+No, thanks
+
+beginner_titleBeginner
+
+advanced_titleAdvanced
+
+master_titleMaster
+R
+awards_unlock_long_title6You earned the Award! Delve into the entire collection
+)
+keyboard_tutor_titleExtended keyboard
+o
+keyboard_tutor_descriptionQTouch and hold a letter to open the extended keyboard and find additional letters
+
+quiz_level_titleQuestion
+!
+event_cristmas_title	Christmas
+5
+event_popup_points_titleThere aren't enough stars
+e
+event_popup_points_textJContinue playing through levels to earn more stars and beautify your room!
+
+selectedSelected
+
+selectSelect
+]
+event_cosmetics_thanksCThanks for taking part in the event!
+Your {0} room looks wonderful!
+%
+event_finished_titleEvent is over
+J
+event_cosmetics_tutorial_part1(Earn stars by progressing through levels
+c
+event_cosmetics_tutorial_part2AChoose delightful {0} room decorations, purchasing them for stars
+]
+event_cosmetics_tutorial_part3;Hurry up! {0} is nearing, and the event has a limited time!
+
+eventEvent
+
+event_finishedFinished
+0
+event_tutorial_titleHow does the Event work?
+
+play_buttonPlay
+*
+privacy_preferencesPrivacy preferences
+
+dh	{0}d {1}h
+0
+tutorial_complete_titleTutorial is complete!
+0
+tutorial_complete_subtitleYou're doing great
+(
+tutorial_gift_textTap to get a gift!
+%
+tutorial_gift_buttonDouble reward
+
+
+gift_titleSpecial gift!
+#
+	gift_textTake your special gift
+&
+gift_n_leftOnly {0} left for today
+
+gift_buttonGet the gift
+*
+gift_ended_textNo gifts left for today
+(
+gift_ended_subtextCome back tomorrow
+ 
+leaderboard_titleLeaderboard
+"
+achievements_titleAchievements
+
+quize_titleTodayâ€™s Quiz
+.
+quize_subtitleComplete to raise your Grade
+<
+notification_5_title$Puzzles are ready for cracking! ğŸ§ 
+)
+notification_5_bodyLetâ€™s play! ğŸ˜€
+<
+notification_6_title$New awesome facts are awaiting! ğŸ¤©
+C
+notification_6_body,Solve puzzles and stop procrastinating! ğŸ˜€
+.
+notification_7_titleDonâ€™t miss out! ğŸ˜±
+C
+notification_7_body,Youâ€™ll get more than just regular quizzes!
+:
+notification_8_title"Itâ€™s time for a smart break ğŸ¤“
+D
+notification_8_body-Solve puzzles, relax and learn something new!
+3
+
+pause_text%Your game is paused.
+Tap to continue.
+,
+	exit_textYou will not lose game progress
+'
+exit_app_titleQuit the application?
+
+exit_noNo
+
+exit_yes_app	Yes, quit
+!
+exit_game_titleExit the game?
+
+exit_yes_game	Yes, exit
+1
+start_game_textDo you want to start the game?
+7
+continue_game_text!Do you want to continue the game?
+&
+clues_and_answersClues and answers
+$
+interesting_factInteresting fact
+
+rank_pointsRANK POINTS
+)
+remove_ads_mainPlay without ad breaks
+)
+leaderboard_tutor_1_stepFinish themes
+'
+leaderboard_tutor_2_stepEarn points
+7
+leaderboard_tutor_3_stepCompete with other players!
+"
+tap_to_continueTap to continue
+$
+offer_welcome_titleWelcome offer
+.
+offer_welcome_2_titleLimited special offer
+@
+offer_welcome_text*Unlock a special offer to get extra hints!
+
+buy_forBuy for
+Q
+
+share_textCFind out more interesting facts and puzzles at https://crostic.com/
+
+lang_plPolish
+
+lang_msMalay
+N
+goals_rank_points_annotation.Complete today's goals to earn {0} RANK POINTS
+1
+earn_rank_pointsYou've earned {0} RANK POINTS
+6
+tutorial_complete_subtitle_2We have a gift for you
+|
+lock_tutorial_1iThe lock is hiding the cell. To unlock it, place the correct letter, highlighted in light blue, beside it
+€
+lock_tutorial_2mThe double lock opens when the correct letter, highlighted in light blue, is placed on both sides of the cell
+O
+lock_tutorial_3<The lock with the question mark hides the cell and its index
+f
+lock_tutorial_3_2QPlace the correct letter, highlighted in light blue, beside it to reveal the cell
+˜
+lock_tutorial_4„The double lock with the question mark opens when the correct letter, highlighted in light blue, is placed on both sides of the lock
+
+mistakesCounterMistakes
++
+need_more_mistakesMistake limit reached
+
+restore_mistakeRevive
+
+restartRestart
+]
+tutorial_2_modalIEach letter has a unique index. Use the indexes to enter the same letters
+
+tutorial_2_1_modalkEach letter has a unique index. Use the indexes to enter the letters from your first answer into the phrase
+_
+tutorial_1_guruLGuess the hidden phrase by answering questions or inputting letters directly
+A
+
+tutorial_63The phrase is almost done - guess the final letter!
+p
+keyboard_tip`*A green letter* on the keyboard means there are cells with that letter in the answers or phrase
+d
+mistakes_tutorialOThis is the Mistake counter. You lose if you make 3 or more mistakes in a level
+
+fullFull
+
+
+need_livesNeed more Lives
+"
+restore_livesRestore all Lives
+
+restore_lifeRestore 1 Life
+;
+live_notification_title Lives have been restored! â¤ï¸
+G
+live_notification_body-Continue playing and training your brain ğŸ§ 
+'
+one_hand_settingOne-handed gameplay
+"
+highlight_cellsHighlight cells
+
+ad_breakAD BREAK
+>
+keyboard_switch_label%You can change this later in Settings
+(
+green_letters_tutor_titleHow to play
+W
+green_letters_tutor_slide_18Each letter corresponds to a number â€“ for example, {0}
+l
+green_letters_tutor_slide_2MGreen letters on the keyboard are used somewhere in the answers or the phrase
+t
+green_letters_tutor_slide_3UHint: Start by typing the letters you already know â€“ the green ones on the keyboard
+e
+keyboard_tip_newQ*Green letters* are used in the answers or the phrase â€“ try entering them first
+
+choose_a_cellChoose a cell
+"
+choose_a_letterChoose a letter
+H
+step_1_modal_text3Each letter has its own number â€“ for example, {0}
+‹
+step_3_modal_textvHaving a green letter on the keyboard means that it is still in use at the level
+
+Enter the green letter into the word
+A
+step_4_modal_text,Guess remaining letters to solve the puzzle!
+H
+step_6_modal_text3Hint: Start by filling in *the green letters first*
+r
+step_7_modal_text]Hint: You can also enter the known letters in the phrase *to solve it* and complete the level
+?
+step_8_modal_text*If you get stuck, tap on the Hint button.
+
+$
+tutorial_btn_textTap to continue
+
+lang_new_enEnglish
+
+lang_new_pt
+PortuguÃªs
+
+lang_new_fr	FranÃ§ais
+
+lang_new_esEspaÃ±ol
+
+lang_new_ruĞ ÑƒÑÑĞºĞ¸Ğ¹
+
+lang_new_deDeutsch
+
+lang_new_itItaliano
+
+lang_new_svSvenska
+
+lang_new_idBahasa Indonesia
+
+lang_new_trTÃ¼rkÃ§e
+
+lang_new_plPolski
+
+lang_new_msBahasa Melayu
+
+languageLanguage
+ª
+new_lang_descr_text’Levels in new languages have beed added to Crostic: {}! You can select the language later in Settings or by clicking the "Select Language" button.
+#
+according_to_whatPrivacy Policy
+©
+terms_title™By clicking the "Continue", you accept the terms and conditions of personal data processing according to the <u><link="privacy">Privacy Policy</link></u>
+&
+too_many_mistakesToo many Mistakes
+
+out_of_livesGet More Lives
+
+
+more_lives	+{0} life

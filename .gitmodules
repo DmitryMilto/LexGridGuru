@@ -1,0 +1,3 @@
+[submodule "Assets/3rdPartySdks"]
+	path = Assets/3rdPartySdks
+	url = git@gitlab.severex.io:severex/3rd_party_sdks.git

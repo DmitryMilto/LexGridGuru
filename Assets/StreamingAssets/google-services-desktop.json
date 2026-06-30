@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "413492670489",
+    "project_id": "crostic-pro",
+    "storage_bucket": "crostic-pro.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:413492670489:android:4a356956e63ff6e1027a88",
+        "android_client_info": {
+          "package_name": "com.severex.crossword.word.logic.puzzles"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDoZWAnokBMtJ6jI2i2IUJVMhkdDIwVZfk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

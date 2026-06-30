@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75bef937572b94964bd0727fe03a4590, type: 3}
+  m_Name: StreamingConfig
+  m_EditorClassIdentifier: 
+  _embeddedPath:
+  - google-services-desktop.json
+  - e/levels/1721213875400.bin
+  - e/levels/1721213875400.img
+  - e/levels/1721213875400.img.android
+  - e/levels/1721213875400.img.ios
+  - e/levels/1721214010144.bin
+  - e/levels/1721214010144.img
+  - e/levels/1721214010144.img.android
+  - e/levels/1721214010144.img.ios
+  - e/levels/library.bin

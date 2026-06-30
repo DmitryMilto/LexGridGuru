@@ -1,0 +1,21 @@
+{
+    "name": "Client.Tools.Editor",
+    "rootNamespace": "",
+    "references": [
+        "Client",
+        "UniTask",
+        "Severex.Core",
+        "Severex.Core.Editor"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

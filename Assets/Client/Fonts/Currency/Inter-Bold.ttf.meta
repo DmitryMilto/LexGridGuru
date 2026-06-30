@@ -1,0 +1,21 @@
+fileFormatVersion: 2
+guid: 29bf1f02240364d109ac0df41eeb8723
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - Inter 18pt
+  fallbackFontReferences: []
+  customCharacters: "$_\xA3\xA5\u0130\u2026\u20A3\u20A4\u20A9\u20AB\u20AC\u20AD\u20AE\u20B1\u20B2\u20B4\u20B8\u20B9\u20BA\u20BD"
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
